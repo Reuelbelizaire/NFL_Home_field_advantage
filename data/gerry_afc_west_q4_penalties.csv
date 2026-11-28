@@ -1,0 +1,828 @@
+game_id,season,week,division,home_team,away_team,play_id,penalized_side,penalty_team,penalty_type,penalty_category,penalty_yards,play_type,down,ydstogo,covid_2020
+2018_01_KC_LAC,2018,1,AFC West,LAC,KC,3308,Home,LAC,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_01_KC_LAC,2018,1,AFC West,LAC,KC,3331,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,15,0
+2018_01_LA_OAK,2018,1,AFC West,LV,LA,3011,Away,LA,Illegal Use of Hands,Discretionary (judgment),5,no_play,1,10,0
+2018_01_LA_OAK,2018,1,AFC West,LV,LA,3121,Away,LA,Offensive Holding,Discretionary (judgment),10,punt,4,5,0
+2018_01_LA_OAK,2018,1,AFC West,LV,LA,3511,Away,LA,Illegal Block Above the Waist,Discretionary (judgment),10,pass,1,10,0
+2018_01_LA_OAK,2018,1,AFC West,LV,LA,4048,Home,LV,Offensive Holding,Discretionary (judgment),10,run,1,10,0
+2018_01_SEA_DEN,2018,1,AFC West,DEN,SEA,3322,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_01_SEA_DEN,2018,1,AFC West,DEN,SEA,3403,Away,SEA,Roughing the Passer,Discretionary (judgment),5,pass,3,10,0
+2018_01_SEA_DEN,2018,1,AFC West,DEN,SEA,4138,Away,SEA,False Start,Procedural (pre-snap),5,no_play,2,14,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,3428,Home,PIT,Defensive Offside,Other,5,no_play,3,1,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,3469,Away,KC,Illegal Use of Hands,Discretionary (judgment),10,no_play,1,10,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,3526,Home,PIT,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,18,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,3777,Home,PIT,Illegal Formation,Procedural (pre-snap),5,kickoff,NA,0,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,3949,Home,PIT,Illegal Block Above the Waist,Discretionary (judgment),10,pass,3,20,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,4118,Home,PIT,Defensive Offside,Other,5,no_play,2,10,0
+2018_02_KC_PIT,2018,2,AFC West,PIT,KC,4650,Home,PIT,Roughing the Kicker,Discretionary (judgment),15,no_play,4,6,0
+2018_02_LAC_BUF,2018,2,AFC West,BUF,LAC,3510,Away,LAC,Delay of Game,Procedural (pre-snap),5,no_play,4,3,0
+2018_02_LAC_BUF,2018,2,AFC West,BUF,LAC,3552,Home,BUF,False Start,Procedural (pre-snap),1,no_play,1,10,0
+2018_02_LAC_BUF,2018,2,AFC West,BUF,LAC,3724,Home,BUF,Defensive Too Many Men on Field,Other,0,no_play,2,1,0
+2018_02_OAK_DEN,2018,2,AFC West,DEN,LV,3186,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_02_OAK_DEN,2018,2,AFC West,DEN,LV,3653,Away,LV,False Start,Procedural (pre-snap),5,no_play,2,4,0
+2018_02_OAK_DEN,2018,2,AFC West,DEN,LV,3781,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_03_DEN_BAL,2018,3,AFC West,BAL,DEN,3652,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,2,5,0
+2018_03_DEN_BAL,2018,3,AFC West,BAL,DEN,3690,Home,BAL,Illegal Block Above the Waist,Discretionary (judgment),10,pass,2,15,0
+2018_03_DEN_BAL,2018,3,AFC West,BAL,DEN,3774,Away,DEN,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,13,0
+2018_03_DEN_BAL,2018,3,AFC West,BAL,DEN,3871,Home,BAL,Defensive Pass Interference,Discretionary (judgment),17,no_play,1,10,0
+2018_03_DEN_BAL,2018,3,AFC West,BAL,DEN,3988,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_03_DEN_BAL,2018,3,AFC West,BAL,DEN,4168,Away,DEN,Offensive Too Many Men on Field,Other,5,no_play,4,1,0
+2018_03_LAC_LA,2018,3,AFC West,LA,LAC,3332,Home,LA,Unnecessary Roughness,Discretionary (judgment),10,kickoff,NA,0,0
+2018_03_LAC_LA,2018,3,AFC West,LA,LAC,3409,Home,LA,Face Mask,Discretionary (judgment),15,no_play,1,10,0
+2018_03_LAC_LA,2018,3,AFC West,LA,LAC,3486,Home,LA,Offensive Holding,Discretionary (judgment),9,no_play,3,21,0
+2018_03_OAK_MIA,2018,3,AFC West,MIA,LV,2900,Away,LV,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,10,0
+2018_03_OAK_MIA,2018,3,AFC West,MIA,LV,3232,Away,LV,Unnecessary Roughness,Discretionary (judgment),10,kickoff,NA,0,0
+2018_03_OAK_MIA,2018,3,AFC West,MIA,LV,3321,Home,MIA,Defensive Pass Interference,Discretionary (judgment),13,no_play,3,3,0
+2018_03_OAK_MIA,2018,3,AFC West,MIA,LV,3487,Home,MIA,Illegal Substitution,Other,5,no_play,2,4,0
+2018_03_OAK_MIA,2018,3,AFC West,MIA,LV,3813,Away,LV,Illegal Formation,Procedural (pre-snap),5,kickoff,NA,0,0
+2018_03_SF_KC,2018,3,AFC West,KC,SF,4195,Away,SF,Offensive Pass Interference,Discretionary (judgment),10,no_play,4,7,0
+2018_03_SF_KC,2018,3,AFC West,KC,SF,4316,Away,SF,Defensive Pass Interference,Discretionary (judgment),11,no_play,3,11,0
+2018_04_CLE_OAK,2018,4,AFC West,LV,CLE,3479,Away,CLE,Illegal Formation,Procedural (pre-snap),5,extra_point,NA,0,0
+2018_04_CLE_OAK,2018,4,AFC West,LV,CLE,4067,Home,LV,Fair Catch Interference,Other,15,punt,4,12,0
+2018_04_CLE_OAK,2018,4,AFC West,LV,CLE,4156,Away,CLE,Delay of Game,Procedural (pre-snap),5,no_play,NA,0,0
+2018_04_CLE_OAK,2018,4,AFC West,LV,CLE,4635,Away,CLE,Defensive Holding,Discretionary (judgment),5,no_play,3,1,0
+2018_04_CLE_OAK,2018,4,AFC West,LV,CLE,4714,Home,LV,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2018_04_KC_DEN,2018,4,AFC West,DEN,KC,3275,Away,KC,Illegal Use of Hands,Discretionary (judgment),10,no_play,3,6,0
+2018_04_KC_DEN,2018,4,AFC West,DEN,KC,3358,Away,KC,Offensive Pass Interference,Discretionary (judgment),10,no_play,1,10,0
+2018_04_KC_DEN,2018,4,AFC West,DEN,KC,3746,Away,KC,Intentional Grounding,Other,10,pass,1,10,0
+2018_04_KC_DEN,2018,4,AFC West,DEN,KC,3792,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,2,20,0
+2018_04_KC_DEN,2018,4,AFC West,DEN,KC,3892,Home,DEN,Defensive Offside,Other,5,no_play,1,10,0
+2018_05_JAX_KC,2018,5,AFC West,KC,JAX,3809,Home,KC,Disqualification,Other,15,pass,3,15,0
+2018_05_JAX_KC,2018,5,AFC West,KC,JAX,4074,Home,KC,Roughing the Passer,Discretionary (judgment),11,pass,1,10,0
+2018_05_JAX_KC,2018,5,AFC West,KC,JAX,4290,Home,KC,False Start,Procedural (pre-snap),4,no_play,3,3,0
+2018_05_JAX_KC,2018,5,AFC West,KC,JAX,4351,Away,JAX,Running Into the Kicker,Other,5,no_play,4,1,0
+2018_05_OAK_LAC,2018,5,AFC West,LAC,LV,2921,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,2,8,0
+2018_05_OAK_LAC,2018,5,AFC West,LAC,LV,3022,Home,LAC,False Start,Procedural (pre-snap),5,no_play,3,6,0
+2018_05_OAK_LAC,2018,5,AFC West,LAC,LV,3534,Away,LV,Unnecessary Roughness,Discretionary (judgment),15,run,2,9,0
+2018_06_LAC_CLE,2018,6,AFC West,CLE,LAC,3314,Away,LAC,Unnecessary Roughness,Discretionary (judgment),15,punt,4,3,0
+2018_06_LAC_CLE,2018,6,AFC West,CLE,LAC,3631,Home,CLE,Face Mask,Discretionary (judgment),9,run,2,1,0
+2018_06_LAC_CLE,2018,6,AFC West,CLE,LAC,3708,Home,CLE,Unnecessary Roughness,Discretionary (judgment),4,pass,3,9,0
+2018_06_LAC_CLE,2018,6,AFC West,CLE,LAC,3792,Away,LAC,Offensive Holding,Discretionary (judgment),10,run,1,10,0
+2018_06_LA_DEN,2018,6,AFC West,DEN,LA,3208,Away,LA,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_06_LA_DEN,2018,6,AFC West,DEN,LA,3382,Away,LA,Unnecessary Roughness,Discretionary (judgment),11,pass,1,10,0
+2018_06_LA_DEN,2018,6,AFC West,DEN,LA,3959,Away,LA,Face Mask,Discretionary (judgment),15,no_play,1,10,0
+2018_06_LA_DEN,2018,6,AFC West,DEN,LA,4080,Away,LA,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,4,0
+2018_06_LA_DEN,2018,6,AFC West,DEN,LA,4153,Away,LA,Defensive Pass Interference,Discretionary (judgment),6,no_play,1,7,0
+2018_07_CIN_KC,2018,7,AFC West,KC,CIN,3355,Away,CIN,Unnecessary Roughness,Discretionary (judgment),10,pass,1,10,0
+2018_07_CIN_KC,2018,7,AFC West,KC,CIN,3385,Away,CIN,Unnecessary Roughness,Discretionary (judgment),4,run,1,10,0
+2018_07_CIN_KC,2018,7,AFC West,KC,CIN,3594,Home,KC,Illegal Block Above the Waist,Discretionary (judgment),9,punt,4,3,0
+2018_07_DEN_ARI,2018,7,AFC West,ARI,DEN,3360,Home,ARI,Illegal Block Above the Waist,Discretionary (judgment),4,punt,4,1,0
+2018_07_DEN_ARI,2018,7,AFC West,ARI,DEN,4001,Home,ARI,False Start,Procedural (pre-snap),5,no_play,3,16,0
+2018_08_DEN_KC,2018,8,AFC West,KC,DEN,3151,Away,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_08_DEN_KC,2018,8,AFC West,KC,DEN,4143,Home,KC,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_08_IND_OAK,2018,8,AFC West,LV,IND,3102,Away,IND,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_08_IND_OAK,2018,8,AFC West,LV,IND,3267,Home,LV,Defensive Offside,Other,5,extra_point,NA,0,0
+2018_08_IND_OAK,2018,8,AFC West,LV,IND,3485,Away,IND,Offensive Holding,Discretionary (judgment),10,no_play,2,6,0
+2018_08_IND_OAK,2018,8,AFC West,LV,IND,3541,Home,LV,Defensive Offside,Other,5,no_play,1,10,0
+2018_08_IND_OAK,2018,8,AFC West,LV,IND,3698,Home,LV,Horse Collar Tackle,Discretionary (judgment),9,run,2,8,0
+2018_08_IND_OAK,2018,8,AFC West,LV,IND,3939,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,3,5,0
+2018_09_HOU_DEN,2018,9,AFC West,DEN,HOU,3358,Away,HOU,Offensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2018_09_HOU_DEN,2018,9,AFC West,DEN,HOU,3518,Away,HOU,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2018_09_HOU_DEN,2018,9,AFC West,DEN,HOU,3770,Home,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_09_HOU_DEN,2018,9,AFC West,DEN,HOU,3793,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,15,0
+2018_09_KC_CLE,2018,9,AFC West,CLE,KC,3473,Away,KC,Defensive Holding,Discretionary (judgment),5,no_play,2,10,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,2989,Home,SEA,Offensive Holding,Discretionary (judgment),10,punt,4,8,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,3051,Home,SEA,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,3147,Away,LAC,Illegal Block Above the Waist,Discretionary (judgment),6,punt,4,16,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,3446,Away,LAC,Tripping,Other,10,kickoff,NA,0,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,3501,Away,LAC,Illegal Use of Hands,Discretionary (judgment),5,run,2,10,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,3587,Home,SEA,Illegal Shift,Procedural (pre-snap),5,no_play,2,7,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,4067,Away,LAC,Player Out of Bounds on Kick,Other,5,punt,4,17,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,4177,Away,LAC,Roughing the Passer,Discretionary (judgment),15,pass,1,10,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,4315,Away,LAC,Defensive Pass Interference,Discretionary (judgment),19,no_play,4,2,0
+2018_09_LAC_SEA,2018,9,AFC West,SEA,LAC,4369,Home,SEA,False Start,Procedural (pre-snap),5,no_play,1,1,0
+2018_09_OAK_SF,2018,9,AFC West,SF,LV,3318,Away,LV,Illegal Formation,Procedural (pre-snap),5,no_play,4,5,0
+2018_10_ARI_KC,2018,10,AFC West,KC,ARI,2826,Home,KC,Offensive Holding,Discretionary (judgment),10,no_play,2,6,0
+2018_10_ARI_KC,2018,10,AFC West,KC,ARI,3239,Home,KC,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,20,0
+2018_10_ARI_KC,2018,10,AFC West,KC,ARI,3342,Away,ARI,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,7,0
+2018_10_ARI_KC,2018,10,AFC West,KC,ARI,3562,Away,ARI,Offensive Holding,Discretionary (judgment),10,no_play,2,10,0
+2018_10_LAC_OAK,2018,10,AFC West,LV,LAC,2839,Away,LAC,Offensive Holding,Discretionary (judgment),10,run,2,1,0
+2018_10_LAC_OAK,2018,10,AFC West,LV,LAC,2867,Home,LV,Roughing the Passer,Discretionary (judgment),15,no_play,2,7,0
+2018_10_LAC_OAK,2018,10,AFC West,LV,LAC,2904,Away,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_10_LAC_OAK,2018,10,AFC West,LV,LAC,3453,Away,LAC,Unnecessary Roughness,Discretionary (judgment),15,no_play,2,3,0
+2018_10_LAC_OAK,2018,10,AFC West,LV,LAC,3627,Away,LAC,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,2,5,0
+2018_11_DEN_LAC,2018,11,AFC West,LAC,DEN,3479,Home,LAC,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2018_11_DEN_LAC,2018,11,AFC West,LAC,DEN,3780,Home,LAC,Defensive Holding,Discretionary (judgment),5,no_play,3,4,0
+2018_11_DEN_LAC,2018,11,AFC West,LAC,DEN,4201,Away,DEN,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,6,0
+2018_11_KC_LA,2018,11,AFC West,LA,KC,4120,Away,KC,Taunting,Discretionary (judgment),15,pass,1,10,0
+2018_11_KC_LA,2018,11,AFC West,LA,KC,4174,Home,LA,Offensive Holding,Discretionary (judgment),10,kickoff,NA,0,0
+2018_11_KC_LA,2018,11,AFC West,LA,KC,4886,Home,LA,Lowering the Head to Initiate Contact,Discretionary (judgment),10,pass,1,10,0
+2018_11_KC_LA,2018,11,AFC West,LA,KC,5314,Home,LA,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_11_OAK_ARI,2018,11,AFC West,ARI,LV,3918,Home,ARI,Unnecessary Roughness,Discretionary (judgment),15,run,2,12,0
+2018_11_OAK_ARI,2018,11,AFC West,ARI,LV,3961,Home,ARI,Offensive Holding,Discretionary (judgment),10,run,3,23,0
+2018_12_ARI_LAC,2018,12,AFC West,LAC,ARI,3339,Away,ARI,Horse Collar Tackle,Discretionary (judgment),15,run,1,10,0
+2018_12_OAK_BAL,2018,12,AFC West,BAL,LV,3271,Away,LV,Encroachment,Other,5,no_play,3,1,0
+2018_12_OAK_BAL,2018,12,AFC West,BAL,LV,3338,Home,BAL,False Start,Procedural (pre-snap),5,no_play,1,3,0
+2018_12_OAK_BAL,2018,12,AFC West,BAL,LV,3592,Home,BAL,Offensive Holding,Discretionary (judgment),10,no_play,3,7,0
+2018_12_OAK_BAL,2018,12,AFC West,BAL,LV,3933,Home,BAL,Offensive Holding,Discretionary (judgment),10,punt,4,14,0
+2018_12_PIT_DEN,2018,12,AFC West,DEN,PIT,3516,Home,DEN,Illegal Shift,Procedural (pre-snap),5,no_play,1,10,0
+2018_12_PIT_DEN,2018,12,AFC West,DEN,PIT,3871,Home,DEN,Illegal Formation,Procedural (pre-snap),5,no_play,2,2,0
+2018_13_DEN_CIN,2018,13,AFC West,CIN,DEN,3411,Home,CIN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_13_DEN_CIN,2018,13,AFC West,CIN,DEN,3563,Home,CIN,Unnecessary Roughness,Discretionary (judgment),15,no_play,1,10,0
+2018_13_DEN_CIN,2018,13,AFC West,CIN,DEN,4028,Away,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,7,0
+2018_13_DEN_CIN,2018,13,AFC West,CIN,DEN,4181,Away,DEN,False Start,Procedural (pre-snap),5,no_play,2,7,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,3767,Away,KC,Offensive Holding,Discretionary (judgment),7,kickoff,NA,0,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,3823,Away,KC,Offensive Holding,Discretionary (judgment),9,pass,2,3,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,3951,Away,KC,Defensive Pass Interference,Discretionary (judgment),17,no_play,2,12,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,4132,Home,LV,Defensive Holding,Discretionary (judgment),5,run,1,10,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,4187,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,2,1,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,4244,Home,LV,Defensive Offside,Other,5,no_play,3,5,0
+2018_13_KC_OAK,2018,13,AFC West,LV,KC,4662,Away,KC,Defensive Offside,Other,5,no_play,1,10,0
+2018_13_LAC_PIT,2018,13,AFC West,PIT,LAC,2957,Home,PIT,Offensive Holding,Discretionary (judgment),10,no_play,2,9,0
+2018_13_LAC_PIT,2018,13,AFC West,PIT,LAC,3632,Away,LAC,Unnecessary Roughness,Discretionary (judgment),15,no_play,2,10,0
+2018_13_LAC_PIT,2018,13,AFC West,PIT,LAC,4117,Home,PIT,Defensive Offside,Other,5,no_play,3,9,0
+2018_13_LAC_PIT,2018,13,AFC West,PIT,LAC,4148,Home,PIT,Defensive Offside,Other,5,no_play,3,4,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,3026,Home,KC,Intentional Grounding,Other,8,pass,1,10,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,3048,Away,BAL,Defensive Holding,Discretionary (judgment),5,no_play,2,18,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,3151,Home,KC,Illegal Block Above the Waist,Discretionary (judgment),10,pass,3,8,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,3361,Away,BAL,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,10,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,3422,Away,BAL,Illegal Substitution,Other,5,no_play,3,19,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,3809,Home,KC,Illegal Formation,Procedural (pre-snap),5,no_play,1,10,0
+2018_14_BAL_KC,2018,14,AFC West,KC,BAL,4014,Home,KC,False Start,Procedural (pre-snap),5,no_play,4,4,0
+2018_14_CIN_LAC,2018,14,AFC West,LAC,CIN,3625,Home,LAC,Defensive Pass Interference,Discretionary (judgment),9,no_play,3,6,0
+2018_14_CIN_LAC,2018,14,AFC West,LAC,CIN,3741,Home,LAC,Defensive Holding,Discretionary (judgment),1,no_play,3,1,0
+2018_14_CIN_LAC,2018,14,AFC West,LAC,CIN,3822,Away,CIN,Illegal Block Above the Waist,Discretionary (judgment),10,kickoff,NA,0,0
+2018_14_DEN_SF,2018,14,AFC West,SF,DEN,4140,Home,SF,Unnecessary Roughness,Discretionary (judgment),15,pass,2,1,0
+2018_14_DEN_SF,2018,14,AFC West,SF,DEN,4369,Home,SF,Defensive Pass Interference,Discretionary (judgment),2,no_play,1,3,0
+2018_14_DEN_SF,2018,14,AFC West,SF,DEN,4667,Home,SF,False Start,Procedural (pre-snap),5,no_play,3,2,0
+2018_14_PIT_OAK,2018,14,AFC West,LV,PIT,3128,Home,LV,False Start,Procedural (pre-snap),5,no_play,3,10,0
+2018_14_PIT_OAK,2018,14,AFC West,LV,PIT,3174,Home,LV,Fair Catch Interference,Other,15,punt,4,15,0
+2018_14_PIT_OAK,2018,14,AFC West,LV,PIT,3355,Home,LV,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_14_PIT_OAK,2018,14,AFC West,LV,PIT,3767,Home,LV,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2018_15_CLE_DEN,2018,15,AFC West,DEN,CLE,3285,Home,DEN,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,23,0
+2018_15_CLE_DEN,2018,15,AFC West,DEN,CLE,3875,Home,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,1,0
+2018_15_CLE_DEN,2018,15,AFC West,DEN,CLE,3999,Home,DEN,Defensive Too Many Men on Field,Other,5,no_play,2,8,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,3075,Away,LAC,Defensive Holding,Discretionary (judgment),5,no_play,3,10,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,3264,Home,KC,Illegal Shift,Procedural (pre-snap),5,no_play,1,10,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,3297,Away,LAC,Defensive Holding,Discretionary (judgment),5,no_play,1,15,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,3769,Home,KC,Defensive Holding,Discretionary (judgment),3,no_play,4,3,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,3841,Home,KC,Illegal Block Above the Waist,Discretionary (judgment),10,kickoff,NA,0,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,3956,Home,KC,False Start,Procedural (pre-snap),5,no_play,3,8,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,4039,Away,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_15_LAC_KC,2018,15,AFC West,KC,LAC,4267,Home,KC,Defensive Pass Interference,Discretionary (judgment),9,no_play,3,10,0
+2018_15_OAK_CIN,2018,15,AFC West,CIN,LV,3505,Home,CIN,Offensive Holding,Discretionary (judgment),10,no_play,2,7,0
+2018_15_OAK_CIN,2018,15,AFC West,CIN,LV,3717,Home,CIN,Unsportsmanlike Conduct,Discretionary (judgment),15,kickoff,NA,0,0
+2018_15_OAK_CIN,2018,15,AFC West,CIN,LV,4319,Away,LV,Defensive Holding,Discretionary (judgment),5,run,2,9,0
+2018_16_BAL_LAC,2018,16,AFC West,LAC,BAL,3712,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2018_16_DEN_OAK,2018,16,AFC West,LV,DEN,3258,Home,LV,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2018_16_DEN_OAK,2018,16,AFC West,LV,DEN,3432,Away,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2018_16_DEN_OAK,2018,16,AFC West,LV,DEN,3944,Away,DEN,Illegal Block Above the Waist,Discretionary (judgment),10,kickoff,NA,0,0
+2018_16_DEN_OAK,2018,16,AFC West,LV,DEN,4040,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,3,4,0
+2018_16_DEN_OAK,2018,16,AFC West,LV,DEN,4106,Away,DEN,False Start,Procedural (pre-snap),5,no_play,4,14,0
+2018_16_KC_SEA,2018,16,AFC West,SEA,KC,3513,Away,KC,False Start,Procedural (pre-snap),5,no_play,2,5,0
+2018_16_KC_SEA,2018,16,AFC West,SEA,KC,3758,Away,KC,Defensive Holding,Discretionary (judgment),2,no_play,3,4,0
+2018_17_LAC_DEN,2018,17,AFC West,DEN,LAC,3474,Away,LAC,Offensive Holding,Discretionary (judgment),10,run,2,2,0
+2018_17_LAC_DEN,2018,17,AFC West,DEN,LAC,3551,Away,LAC,Tripping,Other,11,no_play,2,8,0
+2018_17_LAC_DEN,2018,17,AFC West,DEN,LAC,3787,Home,DEN,Unnecessary Roughness,Discretionary (judgment),14,pass,2,11,0
+2018_17_LAC_DEN,2018,17,AFC West,DEN,LAC,4215,Away,LAC,Delay of Game,Procedural (pre-snap),5,no_play,3,10,0
+2018_17_LAC_DEN,2018,17,AFC West,DEN,LAC,4238,Home,DEN,Defensive Holding,Discretionary (judgment),5,no_play,3,15,0
+2019_01_IND_LAC,2019,1,AFC West,LAC,IND,2789,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_01_IND_LAC,2019,1,AFC West,LAC,IND,3478,Home,LAC,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2019_01_IND_LAC,2019,1,AFC West,LAC,IND,3501,Away,IND,Defensive Pass Interference,Discretionary (judgment),3,no_play,1,15,0
+2019_01_KC_JAX,2019,1,AFC West,JAX,KC,2897,Home,JAX,Defensive Offside,Other,5,no_play,2,11,0
+2019_01_KC_JAX,2019,1,AFC West,JAX,KC,2932,Home,JAX,Defensive Offside,Other,5,no_play,2,6,0
+2019_01_KC_JAX,2019,1,AFC West,JAX,KC,3356,Away,KC,Offensive Holding,Discretionary (judgment),10,pass,3,8,0
+2019_01_KC_JAX,2019,1,AFC West,JAX,KC,3498,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,3,5,0
+2019_01_KC_JAX,2019,1,AFC West,JAX,KC,3663,Away,KC,Lowering the Head to Initiate Contact,Discretionary (judgment),15,no_play,1,10,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,2921,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,2,4,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,2963,Away,CHI,Roughing the Passer,Discretionary (judgment),15,no_play,2,14,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,3448,Home,DEN,Offensive Holding,Discretionary (judgment),10,run,1,10,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,4122,Home,DEN,Delay of Game,Procedural (pre-snap),5,no_play,NA,0,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,4142,Away,CHI,Defensive Offside,Other,1,extra_point,NA,0,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,4198,Home,DEN,Roughing the Passer,Discretionary (judgment),15,pass,1,10,0
+2019_02_CHI_DEN,2019,2,AFC West,DEN,CHI,4299,Away,CHI,Offensive Too Many Men on Field,Other,5,no_play,4,10,0
+2019_02_KC_OAK,2019,2,AFC West,LV,KC,3406,Home,LV,Defensive Pass Interference,Discretionary (judgment),12,no_play,3,2,0
+2019_02_KC_OAK,2019,2,AFC West,LV,KC,3606,Home,LV,False Start,Procedural (pre-snap),5,no_play,4,2,0
+2019_02_KC_OAK,2019,2,AFC West,LV,KC,3976,Away,KC,Offensive Holding,Discretionary (judgment),10,punt,4,21,0
+2019_02_KC_OAK,2019,2,AFC West,LV,KC,4078,Away,KC,Offensive Holding,Discretionary (judgment),10,run,2,7,0
+2019_02_LAC_DET,2019,2,AFC West,DET,LAC,3765,Away,LAC,Delay of Game,Procedural (pre-snap),5,no_play,3,14,0
+2019_03_BAL_KC,2019,3,AFC West,KC,BAL,3696,Away,BAL,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,10,0
+2019_03_BAL_KC,2019,3,AFC West,KC,BAL,3968,Away,BAL,Illegal Use of Hands,Discretionary (judgment),5,no_play,1,10,0
+2019_03_DEN_GB,2019,3,AFC West,GB,DEN,3293,Home,GB,Delay of Game,Procedural (pre-snap),5,no_play,1,10,0
+2019_03_HOU_LAC,2019,3,AFC West,LAC,HOU,4097,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,3,4,0
+2019_03_HOU_LAC,2019,3,AFC West,LAC,HOU,4172,Away,HOU,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,4,14,0
+2019_03_OAK_MIN,2019,3,AFC West,MIN,LV,3046,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,4,0
+2019_04_JAX_DEN,2019,4,AFC West,DEN,JAX,3348,Away,JAX,Offensive Holding,Discretionary (judgment),10,no_play,2,6,0
+2019_04_JAX_DEN,2019,4,AFC West,DEN,JAX,4007,Home,DEN,Offensive Holding,Discretionary (judgment),10,run,2,8,0
+2019_04_JAX_DEN,2019,4,AFC West,DEN,JAX,4146,Home,DEN,Roughing the Passer,Discretionary (judgment),15,pass,2,10,0
+2019_04_JAX_DEN,2019,4,AFC West,DEN,JAX,4276,Away,JAX,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_04_KC_DET,2019,4,AFC West,DET,KC,3599,Home,DET,Neutral Zone Infraction,Procedural (pre-snap),1,no_play,2,2,0
+2019_04_KC_DET,2019,4,AFC West,DET,KC,3825,Away,KC,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,21,0
+2019_04_KC_DET,2019,4,AFC West,DET,KC,4490,Home,DET,Defensive Holding,Discretionary (judgment),5,run,1,10,0
+2019_04_LAC_MIA,2019,4,AFC West,MIA,LAC,2955,Away,LAC,Offensive Holding,Discretionary (judgment),10,punt,4,17,0
+2019_04_OAK_IND,2019,4,AFC West,IND,LV,3709,Away,LV,Face Mask,Discretionary (judgment),10,run,2,2,0
+2019_04_OAK_IND,2019,4,AFC West,IND,LV,3753,Away,LV,Defensive Holding,Discretionary (judgment),5,no_play,1,9,0
+2019_04_OAK_IND,2019,4,AFC West,IND,LV,3895,Away,LV,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2019_04_OAK_IND,2019,4,AFC West,IND,LV,3942,Away,LV,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2019_04_OAK_IND,2019,4,AFC West,IND,LV,4007,Away,LV,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2019_04_OAK_IND,2019,4,AFC West,IND,LV,4215,Home,IND,Ineligible Downfield Pass,Other,5,no_play,1,10,0
+2019_05_DEN_LAC,2019,5,AFC West,LAC,DEN,3207,Away,DEN,Ineligible Downfield Pass,Other,5,no_play,1,10,0
+2019_05_DEN_LAC,2019,5,AFC West,LAC,DEN,3323,Away,DEN,Defensive Pass Interference,Discretionary (judgment),31,no_play,1,10,0
+2019_05_DEN_LAC,2019,5,AFC West,LAC,DEN,3565,Away,DEN,Defensive Offside,Other,5,no_play,1,10,0
+2019_05_DEN_LAC,2019,5,AFC West,LAC,DEN,3817,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,2,8,0
+2019_05_IND_KC,2019,5,AFC West,KC,IND,3554,Away,IND,Offensive Pass Interference,Discretionary (judgment),10,no_play,3,2,0
+2019_05_IND_KC,2019,5,AFC West,KC,IND,3887,Home,KC,Face Mask,Discretionary (judgment),15,pass,1,10,0
+2019_05_IND_KC,2019,5,AFC West,KC,IND,4258,Away,IND,Defensive Holding,Discretionary (judgment),5,run,1,10,0
+2019_05_IND_KC,2019,5,AFC West,KC,IND,4290,Away,IND,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2019_06_HOU_KC,2019,6,AFC West,KC,HOU,3552,Away,HOU,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,10,0
+2019_06_HOU_KC,2019,6,AFC West,KC,HOU,3651,Home,KC,Defensive Holding,Discretionary (judgment),5,no_play,2,6,0
+2019_06_HOU_KC,2019,6,AFC West,KC,HOU,3733,Away,HOU,Ineligible Downfield Pass,Other,5,no_play,1,10,0
+2019_06_HOU_KC,2019,6,AFC West,KC,HOU,3886,Away,HOU,Ineligible Downfield Pass,Other,5,no_play,1,10,0
+2019_06_HOU_KC,2019,6,AFC West,KC,HOU,3945,Away,HOU,Illegal Formation,Procedural (pre-snap),5,no_play,2,10,0
+2019_06_PIT_LAC,2019,6,AFC West,LAC,PIT,2880,Away,PIT,Illegal Use of Hands,Discretionary (judgment),5,no_play,2,10,0
+2019_06_PIT_LAC,2019,6,AFC West,LAC,PIT,3307,Away,PIT,Illegal Use of Hands,Discretionary (judgment),5,no_play,1,10,0
+2019_06_TEN_DEN,2019,6,AFC West,DEN,TEN,3024,Away,TEN,Delay of Game,Procedural (pre-snap),5,no_play,2,20,0
+2019_06_TEN_DEN,2019,6,AFC West,DEN,TEN,3076,Home,DEN,Defensive Offside,Other,5,no_play,3,18,0
+2019_06_TEN_DEN,2019,6,AFC West,DEN,TEN,3162,Home,DEN,False Start,Procedural (pre-snap),1,no_play,1,10,0
+2019_06_TEN_DEN,2019,6,AFC West,DEN,TEN,3850,Away,TEN,Offensive Holding,Discretionary (judgment),10,no_play,2,4,0
+2019_06_TEN_DEN,2019,6,AFC West,DEN,TEN,3936,Away,TEN,False Start,Procedural (pre-snap),5,no_play,3,24,0
+2019_07_LAC_TEN,2019,7,AFC West,TEN,LAC,2667,Home,TEN,False Start,Procedural (pre-snap),5,no_play,2,6,0
+2019_07_LAC_TEN,2019,7,AFC West,TEN,LAC,2961,Away,LAC,False Start,Procedural (pre-snap),5,no_play,4,8,0
+2019_07_LAC_TEN,2019,7,AFC West,TEN,LAC,3756,Away,LAC,False Start,Procedural (pre-snap),4,no_play,1,1,0
+2019_07_LAC_TEN,2019,7,AFC West,TEN,LAC,3779,Home,TEN,Defensive Pass Interference,Discretionary (judgment),4,no_play,1,5,0
+2019_07_OAK_GB,2019,7,AFC West,GB,LV,3348,Away,LV,Offensive Holding,Discretionary (judgment),10,punt,4,5,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3162,Away,DEN,Offensive Pass Interference,Discretionary (judgment),10,no_play,3,6,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3219,Home,IND,Offensive Holding,Discretionary (judgment),4,punt,4,16,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3324,Away,DEN,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,11,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3360,Away,DEN,Illegal Block Above the Waist,Discretionary (judgment),10,no_play,1,10,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3459,Away,DEN,Offensive Holding,Discretionary (judgment),10,punt,4,11,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3548,Home,IND,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,3798,Away,DEN,Defensive Pass Interference,Discretionary (judgment),3,no_play,3,5,0
+2019_08_DEN_IND,2019,8,AFC West,IND,DEN,4205,Away,DEN,Horse Collar Tackle,Discretionary (judgment),15,pass,2,10,0
+2019_08_GB_KC,2019,8,AFC West,KC,GB,3343,Away,GB,Illegal Use of Hands,Discretionary (judgment),5,no_play,3,8,0
+2019_08_LAC_CHI,2019,8,AFC West,CHI,LAC,3154,Away,LAC,Offensive Holding,Discretionary (judgment),10,no_play,2,7,0
+2019_08_LAC_CHI,2019,8,AFC West,CHI,LAC,3417,Home,CHI,Face Mask,Discretionary (judgment),12,pass,2,10,0
+2019_08_LAC_CHI,2019,8,AFC West,CHI,LAC,3508,Home,CHI,Illegal Block Above the Waist,Discretionary (judgment),10,kickoff,NA,0,0
+2019_08_LAC_CHI,2019,8,AFC West,CHI,LAC,3669,Home,CHI,Offensive Holding,Discretionary (judgment),10,run,1,10,0
+2019_08_LAC_CHI,2019,8,AFC West,CHI,LAC,3749,Away,LAC,Defensive Pass Interference,Discretionary (judgment),7,no_play,3,2,0
+2019_08_OAK_HOU,2019,8,AFC West,HOU,LV,3595,Away,LV,Roughing the Passer,Discretionary (judgment),15,no_play,1,10,0
+2019_08_OAK_HOU,2019,8,AFC West,HOU,LV,3803,Away,LV,Illegal Contact,Discretionary (judgment),5,run,1,10,0
+2019_08_OAK_HOU,2019,8,AFC West,HOU,LV,3967,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,10,0
+2019_09_CLE_DEN,2019,9,AFC West,DEN,CLE,3118,Home,DEN,Defensive Pass Interference,Discretionary (judgment),10,no_play,3,7,0
+2019_09_CLE_DEN,2019,9,AFC West,DEN,CLE,3249,Away,CLE,Roughing the Passer,Discretionary (judgment),15,no_play,3,4,0
+2019_09_CLE_DEN,2019,9,AFC West,DEN,CLE,3283,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_09_CLE_DEN,2019,9,AFC West,DEN,CLE,3339,Home,DEN,False Start,Procedural (pre-snap),5,no_play,2,6,0
+2019_09_DET_OAK,2019,9,AFC West,LV,DET,3364,Home,LV,Defensive Offside,Other,5,no_play,3,8,0
+2019_09_DET_OAK,2019,9,AFC West,LV,DET,3508,Home,LV,Fair Catch Interference,Other,15,punt,4,3,0
+2019_09_DET_OAK,2019,9,AFC West,LV,DET,4009,Home,LV,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2019_09_DET_OAK,2019,9,AFC West,LV,DET,4113,Home,LV,Defensive Pass Interference,Discretionary (judgment),26,no_play,1,10,0
+2019_09_GB_LAC,2019,9,AFC West,LAC,GB,2873,Away,GB,Defensive Offside,Other,0,no_play,4,1,0
+2019_09_GB_LAC,2019,9,AFC West,LAC,GB,3203,Away,GB,Offside on Free Kick,Other,5,kickoff,NA,0,0
+2019_09_MIN_KC,2019,9,AFC West,KC,MIN,3727,Home,KC,Offensive Holding,Discretionary (judgment),10,no_play,3,1,0
+2019_09_MIN_KC,2019,9,AFC West,KC,MIN,3776,Home,KC,False Start,Procedural (pre-snap),5,no_play,3,11,0
+2019_10_KC_TEN,2019,10,AFC West,TEN,KC,3260,Away,KC,Defensive Holding,Discretionary (judgment),5,run,1,10,0
+2019_10_KC_TEN,2019,10,AFC West,TEN,KC,3334,Home,TEN,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2019_10_KC_TEN,2019,10,AFC West,TEN,KC,3787,Home,TEN,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2019_10_KC_TEN,2019,10,AFC West,TEN,KC,3980,Away,KC,Intentional Grounding,Other,10,no_play,4,7,0
+2019_10_LAC_OAK,2019,10,AFC West,LV,LAC,3206,Home,LV,False Start,Procedural (pre-snap),5,no_play,4,12,0
+2019_10_LAC_OAK,2019,10,AFC West,LV,LAC,3277,Home,LV,Defensive Offside,Other,5,no_play,2,13,0
+2019_10_LAC_OAK,2019,10,AFC West,LV,LAC,3381,Home,LV,Defensive Pass Interference,Discretionary (judgment),12,no_play,2,11,0
+2019_10_LAC_OAK,2019,10,AFC West,LV,LAC,3435,Away,LAC,Offensive Holding,Discretionary (judgment),10,no_play,2,5,0
+2019_10_LAC_OAK,2019,10,AFC West,LV,LAC,3499,Home,LV,Defensive Pass Interference,Discretionary (judgment),8,no_play,1,10,0
+2019_10_LAC_OAK,2019,10,AFC West,LV,LAC,4078,Home,LV,Defensive Holding,Discretionary (judgment),5,no_play,4,10,0
+2019_11_CIN_OAK,2019,11,AFC West,LV,CIN,3212,Home,LV,False Start,Procedural (pre-snap),5,no_play,1,1,0
+2019_11_DEN_MIN,2019,11,AFC West,MIN,DEN,3902,Away,DEN,Offensive Holding,Discretionary (judgment),10,run,2,8,0
+2019_11_DEN_MIN,2019,11,AFC West,MIN,DEN,3974,Away,DEN,False Start,Procedural (pre-snap),5,no_play,3,1,0
+2019_12_DEN_BUF,2019,12,AFC West,BUF,DEN,3273,Home,BUF,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_12_DEN_BUF,2019,12,AFC West,BUF,DEN,3388,Home,BUF,Delay of Game,Procedural (pre-snap),5,no_play,4,4,0
+2019_12_DEN_BUF,2019,12,AFC West,BUF,DEN,3505,Away,DEN,Unnecessary Roughness,Discretionary (judgment),15,punt,4,19,0
+2019_12_DEN_BUF,2019,12,AFC West,BUF,DEN,4166,Away,DEN,Encroachment,Other,5,no_play,4,1,0
+2019_12_OAK_NYJ,2019,12,AFC West,NYJ,LV,3216,Home,NYJ,Unsportsmanlike Conduct,Discretionary (judgment),12,pass,3,7,0
+2019_12_OAK_NYJ,2019,12,AFC West,NYJ,LV,3586,Home,NYJ,Delay of Game,Procedural (pre-snap),5,no_play,4,5,0
+2019_13_LAC_DEN,2019,13,AFC West,DEN,LAC,3511,Away,LAC,False Start,Procedural (pre-snap),5,no_play,4,1,0
+2019_13_LAC_DEN,2019,13,AFC West,DEN,LAC,3534,Away,LAC,False Start,Procedural (pre-snap),5,no_play,4,6,0
+2019_13_LAC_DEN,2019,13,AFC West,DEN,LAC,3741,Away,LAC,Defensive Pass Interference,Discretionary (judgment),37,no_play,1,10,0
+2019_13_OAK_KC,2019,13,AFC West,KC,LV,3319,Away,LV,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,8,0
+2019_13_OAK_KC,2019,13,AFC West,KC,LV,3342,Away,LV,Unnecessary Roughness,Discretionary (judgment),8,no_play,3,3,0
+2019_14_DEN_HOU,2019,14,AFC West,HOU,DEN,3211,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_14_DEN_HOU,2019,14,AFC West,HOU,DEN,3243,Away,DEN,Offensive Holding,Discretionary (judgment),10,run,1,20,0
+2019_14_DEN_HOU,2019,14,AFC West,HOU,DEN,3409,Home,HOU,False Start,Procedural (pre-snap),5,no_play,3,10,0
+2019_14_DEN_HOU,2019,14,AFC West,HOU,DEN,3675,Away,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,5,0
+2019_14_KC_NE,2019,14,AFC West,NE,KC,3513,Away,KC,Defensive Pass Interference,Discretionary (judgment),24,no_play,3,3,0
+2019_14_KC_NE,2019,14,AFC West,NE,KC,3765,Away,KC,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,7,0
+2019_14_KC_NE,2019,14,AFC West,NE,KC,4098,Away,KC,False Start,Procedural (pre-snap),5,no_play,3,4,0
+2019_14_KC_NE,2019,14,AFC West,NE,KC,4210,Home,NE,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2019_14_LAC_JAX,2019,14,AFC West,JAX,LAC,3431,Home,JAX,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,6,0
+2019_14_LAC_JAX,2019,14,AFC West,JAX,LAC,3491,Away,LAC,Defensive Pass Interference,Discretionary (judgment),15,no_play,2,5,0
+2019_14_LAC_JAX,2019,14,AFC West,JAX,LAC,3782,Away,LAC,False Start,Procedural (pre-snap),5,no_play,3,6,0
+2019_14_TEN_OAK,2019,14,AFC West,LV,TEN,3611,Home,LV,Encroachment,Other,5,no_play,2,10,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,2742,Away,JAX,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,9,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,2948,Home,LV,Defensive Offside,Other,5,no_play,3,8,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,3039,Home,LV,Defensive Pass Interference,Discretionary (judgment),21,no_play,1,10,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,4039,Home,LV,Delay of Game,Procedural (pre-snap),5,no_play,1,10,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,3579,Away,JAX,Running Into the Kicker,Other,5,no_play,4,11,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,3734,Home,LV,Roughing the Passer,Discretionary (judgment),9,no_play,1,10,0
+2019_15_JAX_OAK,2019,15,AFC West,LV,JAX,3906,Away,JAX,Defensive Pass Interference,Discretionary (judgment),33,no_play,2,10,0
+2019_15_MIN_LAC,2019,15,AFC West,LAC,MIN,2854,Home,LAC,False Start,Procedural (pre-snap),5,no_play,4,9,0
+2019_15_MIN_LAC,2019,15,AFC West,LAC,MIN,2986,Away,MIN,Offensive Holding,Discretionary (judgment),11,no_play,2,6,0
+2019_15_MIN_LAC,2019,15,AFC West,LAC,MIN,3482,Away,MIN,Offensive Holding,Discretionary (judgment),10,run,1,10,0
+2019_15_MIN_LAC,2019,15,AFC West,LAC,MIN,3629,Away,MIN,Offensive Holding,Discretionary (judgment),10,run,1,15,0
+2019_16_DET_DEN,2019,16,AFC West,DEN,DET,2939,Away,DET,Unnecessary Roughness,Discretionary (judgment),15,punt,4,9,0
+2019_16_DET_DEN,2019,16,AFC West,DEN,DET,3194,Home,DEN,Illegal Use of Hands,Discretionary (judgment),5,no_play,1,10,0
+2019_16_DET_DEN,2019,16,AFC West,DEN,DET,3308,Home,DEN,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,16,0
+2019_16_DET_DEN,2019,16,AFC West,DEN,DET,3444,Away,DET,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,1,0
+2019_16_KC_CHI,2019,16,AFC West,CHI,KC,3258,Home,CHI,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2019_16_KC_CHI,2019,16,AFC West,CHI,KC,3374,Away,KC,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,10,0
+2019_16_KC_CHI,2019,16,AFC West,CHI,KC,3397,Away,KC,Defensive Pass Interference,Discretionary (judgment),11,no_play,2,5,0
+2019_16_KC_CHI,2019,16,AFC West,CHI,KC,3430,Away,KC,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2019_16_KC_CHI,2019,16,AFC West,CHI,KC,4023,Away,KC,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,10,0
+2019_16_OAK_LAC,2019,16,AFC West,LAC,LV,3589,Away,LV,Defensive Offside,Other,5,no_play,2,2,0
+2019_17_LAC_KC,2019,17,AFC West,KC,LAC,2741,Home,KC,False Start,Procedural (pre-snap),4,no_play,2,6,0
+2019_17_LAC_KC,2019,17,AFC West,KC,LAC,2906,Away,LAC,False Start,Procedural (pre-snap),5,no_play,2,9,0
+2019_17_LAC_KC,2019,17,AFC West,KC,LAC,3013,Home,KC,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2019_17_LAC_KC,2019,17,AFC West,KC,LAC,3068,Home,KC,Defensive Pass Interference,Discretionary (judgment),5,no_play,2,10,0
+2019_17_LAC_KC,2019,17,AFC West,KC,LAC,3214,Away,LAC,False Start,Procedural (pre-snap),5,no_play,3,4,0
+2019_17_LAC_KC,2019,17,AFC West,KC,LAC,3543,Away,LAC,Defensive Holding,Discretionary (judgment),5,run,1,10,0
+2019_17_OAK_DEN,2019,17,AFC West,DEN,LV,3340,Away,LV,Unnecessary Roughness,Discretionary (judgment),15,run,2,4,0
+2019_17_OAK_DEN,2019,17,AFC West,DEN,LV,3615,Away,LV,Intentional Grounding,Other,10,pass,1,10,0
+2019_17_OAK_DEN,2019,17,AFC West,DEN,LV,3984,Home,DEN,False Start,Procedural (pre-snap),5,no_play,2,11,0
+2019_17_OAK_DEN,2019,17,AFC West,DEN,LV,4037,Home,DEN,Unnecessary Roughness,Discretionary (judgment),15,run,3,8,0
+2019_17_OAK_DEN,2019,17,AFC West,DEN,LV,4263,Home,DEN,Unsportsmanlike Conduct,Discretionary (judgment),3,qb_spike,1,6,0
+2019_17_OAK_DEN,2019,17,AFC West,DEN,LV,4370,Away,LV,Disqualification,Other,15,kickoff,NA,0,0
+2020_01_HOU_KC,2020,1,AFC West,KC,HOU,2900,Away,HOU,Defensive Pass Interference,Discretionary (judgment),7,no_play,4,1,1
+2020_01_LAC_CIN,2020,1,AFC West,CIN,LAC,4099,Home,CIN,False Start,Procedural (pre-snap),5,no_play,1,10,1
+2020_01_LAC_CIN,2020,1,AFC West,CIN,LAC,4494,Home,CIN,Offensive Pass Interference,Discretionary (judgment),10,no_play,1,3,1
+2020_01_LV_CAR,2020,1,AFC West,CAR,LV,3505,Home,CAR,Defensive Pass Interference,Discretionary (judgment),18,no_play,3,8,1
+2020_01_LV_CAR,2020,1,AFC West,CAR,LV,3879,Away,LV,Delay of Game,Procedural (pre-snap),5,no_play,4,2,1
+2020_01_TEN_DEN,2020,1,AFC West,DEN,TEN,3488,Away,TEN,Delay of Game,Procedural (pre-snap),4,no_play,4,1,1
+2020_01_TEN_DEN,2020,1,AFC West,DEN,TEN,4097,Home,DEN,Defensive Pass Interference,Discretionary (judgment),16,no_play,2,10,1
+2020_02_DEN_PIT,2020,2,AFC West,PIT,DEN,3735,Away,DEN,Offensive Holding,Discretionary (judgment),10,run,1,10,1
+2020_02_DEN_PIT,2020,2,AFC West,PIT,DEN,3796,Home,PIT,Defensive Pass Interference,Discretionary (judgment),9,no_play,2,1,1
+2020_02_DEN_PIT,2020,2,AFC West,PIT,DEN,4215,Home,PIT,Defensive Pass Interference,Discretionary (judgment),17,no_play,3,11,1
+2020_02_KC_LAC,2020,2,AFC West,LAC,KC,3171,Home,LAC,Defensive Offside,Other,5,no_play,2,9,1
+2020_02_KC_LAC,2020,2,AFC West,LAC,KC,3362,Home,LAC,Offensive Holding,Discretionary (judgment),10,kickoff,NA,0,1
+2020_02_KC_LAC,2020,2,AFC West,LAC,KC,3652,Away,KC,Roughing the Passer,Discretionary (judgment),15,no_play,3,8,1
+2020_02_KC_LAC,2020,2,AFC West,LAC,KC,3914,Away,KC,False Start,Procedural (pre-snap),5,no_play,1,10,1
+2020_02_KC_LAC,2020,2,AFC West,LAC,KC,4007,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_02_KC_LAC,2020,2,AFC West,LAC,KC,4154,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,2,3,1
+2020_02_NO_LV,2020,2,AFC West,LV,NO,3419,Away,NO,Horse Collar Tackle,Discretionary (judgment),15,run,2,8,1
+2020_02_NO_LV,2020,2,AFC West,LV,NO,3953,Away,NO,Defensive Pass Interference,Discretionary (judgment),29,no_play,3,5,1
+2020_03_CAR_LAC,2020,3,AFC West,LAC,CAR,2956,Home,LAC,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,3,1
+2020_03_CAR_LAC,2020,3,AFC West,LAC,CAR,3024,Away,CAR,False Start,Procedural (pre-snap),5,no_play,3,3,1
+2020_03_CAR_LAC,2020,3,AFC West,LAC,CAR,3419,Home,LAC,Illegal Use of Hands,Discretionary (judgment),10,no_play,1,10,1
+2020_03_CAR_LAC,2020,3,AFC West,LAC,CAR,3989,Away,CAR,Roughing the Passer,Discretionary (judgment),15,pass,2,8,1
+2020_03_CAR_LAC,2020,3,AFC West,LAC,CAR,4076,Home,LAC,False Start,Procedural (pre-snap),5,no_play,2,10,1
+2020_03_KC_BAL,2020,3,AFC West,BAL,KC,3595,Away,KC,Unnecessary Roughness,Discretionary (judgment),15,no_play,1,10,1
+2020_03_KC_BAL,2020,3,AFC West,BAL,KC,3674,Away,KC,Illegal Use of Hands,Discretionary (judgment),5,run,2,10,1
+2020_03_LV_NE,2020,3,AFC West,NE,LV,3349,Away,LV,Defensive Holding,Discretionary (judgment),5,no_play,2,8,1
+2020_03_LV_NE,2020,3,AFC West,NE,LV,3619,Away,LV,Illegal Block Above the Waist,Discretionary (judgment),5,kickoff,NA,0,1
+2020_03_TB_DEN,2020,3,AFC West,DEN,TB,3427,Away,TB,Illegal Use of Hands,Discretionary (judgment),10,no_play,2,10,1
+2020_03_TB_DEN,2020,3,AFC West,DEN,TB,3515,Away,TB,False Start,Procedural (pre-snap),5,no_play,4,2,1
+2020_03_TB_DEN,2020,3,AFC West,DEN,TB,3580,Away,TB,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,6,1
+2020_03_TB_DEN,2020,3,AFC West,DEN,TB,3603,Home,DEN,False Start,Procedural (pre-snap),5,no_play,2,1,1
+2020_03_TB_DEN,2020,3,AFC West,DEN,TB,3788,Away,TB,Defensive Offside,Other,5,no_play,3,1,1
+2020_04_BUF_LV,2020,4,AFC West,LV,BUF,2999,Home,LV,Illegal Block Above the Waist,Discretionary (judgment),10,no_play,1,10,1
+2020_04_BUF_LV,2020,4,AFC West,LV,BUF,3337,Away,BUF,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_04_BUF_LV,2020,4,AFC West,LV,BUF,3679,Away,BUF,False Start,Procedural (pre-snap),5,no_play,4,10,1
+2020_04_BUF_LV,2020,4,AFC West,LV,BUF,3702,Home,LV,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,15,1
+2020_04_BUF_LV,2020,4,AFC West,LV,BUF,3773,Away,BUF,Defensive Pass Interference,Discretionary (judgment),46,no_play,2,4,1
+2020_04_DEN_NYJ,2020,4,AFC West,NYJ,DEN,3965,Home,NYJ,Face Mask,Discretionary (judgment),15,no_play,3,6,1
+2020_04_DEN_NYJ,2020,4,AFC West,NYJ,DEN,4110,Away,DEN,Intentional Grounding,Other,10,pass,3,13,1
+2020_04_DEN_NYJ,2020,4,AFC West,NYJ,DEN,4609,Away,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,13,1
+2020_04_DEN_NYJ,2020,4,AFC West,NYJ,DEN,4649,Home,NYJ,Defensive Offside,Other,5,no_play,4,18,1
+2020_04_DEN_NYJ,2020,4,AFC West,NYJ,DEN,4682,Home,NYJ,Roughing the Passer,Discretionary (judgment),15,no_play,4,13,1
+2020_04_LAC_TB,2020,4,AFC West,TB,LAC,3284,Home,TB,Offensive Pass Interference,Discretionary (judgment),10,no_play,1,10,1
+2020_04_LAC_TB,2020,4,AFC West,TB,LAC,3384,Home,TB,False Start,Procedural (pre-snap),5,no_play,2,4,1
+2020_04_LAC_TB,2020,4,AFC West,TB,LAC,3894,Home,TB,Illegal Block Above the Waist,Discretionary (judgment),10,pass,2,7,1
+2020_04_NE_KC,2020,4,AFC West,KC,NE,2856,Home,KC,Defensive Pass Interference,Discretionary (judgment),16,no_play,2,9,1
+2020_04_NE_KC,2020,4,AFC West,KC,NE,3036,Away,NE,Defensive Pass Interference,Discretionary (judgment),18,no_play,3,10,1
+2020_04_NE_KC,2020,4,AFC West,KC,NE,3081,Away,NE,Unnecessary Roughness,Discretionary (judgment),15,run,1,10,1
+2020_05_LAC_NO,2020,5,AFC West,NO,LAC,3200,Home,NO,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_05_LV_KC,2020,5,AFC West,KC,LV,3326,Away,LV,Face Mask,Discretionary (judgment),15,run,1,10,1
+2020_05_LV_KC,2020,5,AFC West,KC,LV,3440,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_05_LV_KC,2020,5,AFC West,KC,LV,3924,Home,KC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_05_LV_KC,2020,5,AFC West,KC,LV,4083,Away,LV,Face Mask,Discretionary (judgment),7,no_play,2,10,1
+2020_05_LV_KC,2020,5,AFC West,KC,LV,4162,Home,KC,Offside on Free Kick,Other,5,kickoff,NA,0,1
+2020_06_DEN_NE,2020,6,AFC West,NE,DEN,2734,Away,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,1,1
+2020_06_DEN_NE,2020,6,AFC West,NE,DEN,2757,Away,DEN,Kick Catch Interference,Other,15,punt,4,6,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,2888,Home,BUF,False Start,Procedural (pre-snap),4,no_play,4,1,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,2920,Away,KC,Offensive Holding,Discretionary (judgment),6,punt,4,5,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,3005,Home,BUF,Unnecessary Roughness,Discretionary (judgment),15,pass,2,5,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,3066,Home,BUF,Unnecessary Roughness,Discretionary (judgment),15,pass,2,5,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,3269,Away,KC,Defensive Pass Interference,Discretionary (judgment),8,no_play,2,3,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,3327,Away,KC,Illegal Use of Hands,Discretionary (judgment),5,run,2,5,1
+2020_06_KC_BUF,2020,6,AFC West,BUF,KC,3899,Home,BUF,False Start,Procedural (pre-snap),5,no_play,2,7,1
+2020_07_JAX_LAC,2020,7,AFC West,LAC,JAX,3645,Away,JAX,Roughing the Passer,Discretionary (judgment),15,pass,1,10,1
+2020_07_KC_DEN,2020,7,AFC West,DEN,KC,3533,Home,DEN,Unsportsmanlike Conduct,Discretionary (judgment),5,pass,3,11,1
+2020_07_TB_LV,2020,7,AFC West,LV,TB,3413,Home,LV,Defensive Pass Interference,Discretionary (judgment),9,no_play,3,2,1
+2020_08_LAC_DEN,2020,8,AFC West,DEN,LAC,3409,Home,DEN,Illegal Shift,Procedural (pre-snap),5,no_play,1,10,1
+2020_08_LAC_DEN,2020,8,AFC West,DEN,LAC,3619,Home,DEN,Face Mask,Discretionary (judgment),15,no_play,3,1,1
+2020_08_LAC_DEN,2020,8,AFC West,DEN,LAC,3754,Away,LAC,Unnecessary Roughness,Discretionary (judgment),15,run,1,10,1
+2020_08_LAC_DEN,2020,8,AFC West,DEN,LAC,4037,Away,LAC,Illegal Crackback,Other,15,run,1,10,1
+2020_08_LAC_DEN,2020,8,AFC West,DEN,LAC,4360,Away,LAC,Defensive Pass Interference,Discretionary (judgment),5,no_play,3,8,1
+2020_08_LAC_DEN,2020,8,AFC West,DEN,LAC,4665,Away,LAC,Defensive Pass Interference,Discretionary (judgment),17,no_play,4,4,1
+2020_08_LV_CLE,2020,8,AFC West,CLE,LV,2725,Home,CLE,Defensive Offside,Other,5,extra_point,NA,0,1
+2020_08_LV_CLE,2020,8,AFC West,CLE,LV,2984,Home,CLE,Face Mask,Discretionary (judgment),15,no_play,2,4,1
+2020_08_LV_CLE,2020,8,AFC West,CLE,LV,3102,Away,LV,False Start,Procedural (pre-snap),5,no_play,2,6,1
+2020_08_LV_CLE,2020,8,AFC West,CLE,LV,3225,Away,LV,Delay of Game,Procedural (pre-snap),5,no_play,4,1,1
+2020_08_LV_CLE,2020,8,AFC West,CLE,LV,3574,Home,CLE,False Start,Procedural (pre-snap),5,no_play,3,10,1
+2020_08_NYJ_KC,2020,8,AFC West,KC,NYJ,3148,Home,KC,False Start,Procedural (pre-snap),5,no_play,4,3,1
+2020_08_NYJ_KC,2020,8,AFC West,KC,NYJ,3274,Home,KC,Offensive Holding,Discretionary (judgment),10,punt,4,5,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,3203,Away,CAR,Defensive Offside,Other,5,no_play,2,10,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,3323,Home,KC,Unnecessary Roughness,Discretionary (judgment),15,extra_point,NA,0,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,3353,Home,KC,Offside on Free Kick,Other,5,kickoff,NA,0,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,3603,Away,CAR,Illegal Touch Kick,Other,5,kickoff,NA,0,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,3764,Away,CAR,Defensive Offside,Other,5,no_play,3,7,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,3797,Away,CAR,Defensive Holding,Discretionary (judgment),2,run,3,2,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,4378,Home,KC,Defensive Holding,Discretionary (judgment),5,no_play,2,1,1
+2020_09_CAR_KC,2020,9,AFC West,KC,CAR,4413,Away,CAR,Illegal Use of Hands,Discretionary (judgment),10,no_play,1,10,1
+2020_09_DEN_ATL,2020,9,AFC West,ATL,DEN,3820,Home,ATL,Defensive Pass Interference,Discretionary (judgment),14,no_play,1,10,1
+2020_09_DEN_ATL,2020,9,AFC West,ATL,DEN,4113,Home,ATL,Delay of Game,Procedural (pre-snap),5,no_play,4,7,1
+2020_09_DEN_ATL,2020,9,AFC West,ATL,DEN,4183,Home,ATL,Unnecessary Roughness,Discretionary (judgment),15,pass,2,7,1
+2020_09_LV_LAC,2020,9,AFC West,LAC,LV,3131,Away,LV,Defensive Holding,Discretionary (judgment),5,no_play,3,9,1
+2020_09_LV_LAC,2020,9,AFC West,LAC,LV,3563,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_10_DEN_LV,2020,10,AFC West,LV,DEN,3270,Away,DEN,False Start,Procedural (pre-snap),5,no_play,3,10,1
+2020_10_DEN_LV,2020,10,AFC West,LV,DEN,3340,Home,LV,Illegal Shift,Procedural (pre-snap),5,no_play,1,10,1
+2020_10_DEN_LV,2020,10,AFC West,LV,DEN,3595,Home,LV,Unnecessary Roughness,Discretionary (judgment),15,no_play,1,10,1
+2020_10_LAC_MIA,2020,10,AFC West,MIA,LAC,3025,Away,LAC,Unnecessary Roughness,Discretionary (judgment),9,pass,3,8,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,2890,Away,KC,False Start,Procedural (pre-snap),5,no_play,3,11,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,3024,Away,KC,Offensive Holding,Discretionary (judgment),9,punt,4,4,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,3106,Home,LV,Unnecessary Roughness,Discretionary (judgment),15,pass,3,5,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,3569,Away,KC,Defensive Offside,Other,6,no_play,3,1,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,3651,Away,KC,Defensive Pass Interference,Discretionary (judgment),22,no_play,3,10,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,3695,Away,KC,Unsportsmanlike Conduct,Discretionary (judgment),0,run,1,1,1
+2020_11_KC_LV,2020,11,AFC West,LV,KC,3727,Home,LV,False Start,Procedural (pre-snap),4,no_play,1,1,1
+2020_11_MIA_DEN,2020,11,AFC West,DEN,MIA,2894,Away,MIA,False Start,Procedural (pre-snap),5,no_play,3,16,1
+2020_11_MIA_DEN,2020,11,AFC West,DEN,MIA,3362,Away,MIA,Unnecessary Roughness,Discretionary (judgment),10,no_play,2,12,1
+2020_11_MIA_DEN,2020,11,AFC West,DEN,MIA,3520,Home,DEN,Unnecessary Roughness,Discretionary (judgment),15,run,1,10,1
+2020_11_MIA_DEN,2020,11,AFC West,DEN,MIA,3675,Away,MIA,Offensive Holding,Discretionary (judgment),10,no_play,2,10,1
+2020_11_MIA_DEN,2020,11,AFC West,DEN,MIA,3974,Home,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,9,1
+2020_11_NYJ_LAC,2020,11,AFC West,LAC,NYJ,3637,Away,NYJ,Roughing the Passer,Discretionary (judgment),14,no_play,3,9,1
+2020_11_NYJ_LAC,2020,11,AFC West,LAC,NYJ,3967,Home,LAC,Roughing the Passer,Discretionary (judgment),11,pass,3,7,1
+2020_11_NYJ_LAC,2020,11,AFC West,LAC,NYJ,4173,Home,LAC,Offensive Holding,Discretionary (judgment),10,punt,4,10,1
+2020_11_NYJ_LAC,2020,11,AFC West,LAC,NYJ,4275,Home,LAC,Roughing the Passer,Discretionary (judgment),15,no_play,3,4,1
+2020_12_KC_TB,2020,12,AFC West,TB,KC,3559,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,3,7,1
+2020_12_KC_TB,2020,12,AFC West,TB,KC,3594,Home,TB,Roughing the Passer,Discretionary (judgment),15,no_play,3,17,1
+2020_12_KC_TB,2020,12,AFC West,TB,KC,3636,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_12_KC_TB,2020,12,AFC West,TB,KC,3690,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,2,20,1
+2020_12_KC_TB,2020,12,AFC West,TB,KC,3864,Away,KC,Roughing the Passer,Discretionary (judgment),15,no_play,1,10,1
+2020_12_KC_TB,2020,12,AFC West,TB,KC,4015,Away,KC,Roughing the Passer,Discretionary (judgment),7,pass,2,13,1
+2020_12_LAC_BUF,2020,12,AFC West,BUF,LAC,3330,Home,BUF,Roughing the Passer,Discretionary (judgment),15,no_play,3,8,1
+2020_12_LAC_BUF,2020,12,AFC West,BUF,LAC,3363,Home,BUF,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,1,10,1
+2020_12_LAC_BUF,2020,12,AFC West,BUF,LAC,3880,Home,BUF,Unsportsmanlike Conduct,Discretionary (judgment),15,run,1,10,1
+2020_12_LAC_BUF,2020,12,AFC West,BUF,LAC,3997,Home,BUF,Offensive Holding,Discretionary (judgment),10,no_play,3,9,1
+2020_12_LAC_BUF,2020,12,AFC West,BUF,LAC,4346,Away,LAC,Offensive Pass Interference,Discretionary (judgment),10,no_play,4,17,1
+2020_12_LAC_BUF,2020,12,AFC West,BUF,LAC,4426,Home,BUF,Roughing the Passer,Discretionary (judgment),0,no_play,2,1,1
+2020_12_LV_ATL,2020,12,AFC West,ATL,LV,4051,Away,LV,False Start,Procedural (pre-snap),5,no_play,3,6,1
+2020_12_NO_DEN,2020,12,AFC West,DEN,NO,3079,Away,NO,Offensive Holding,Discretionary (judgment),10,extra_point,NA,0,1
+2020_13_DEN_KC,2020,13,AFC West,KC,DEN,3254,Home,KC,Offensive Holding,Discretionary (judgment),10,no_play,3,10,1
+2020_13_DEN_KC,2020,13,AFC West,KC,DEN,3314,Away,DEN,Unnecessary Roughness,Discretionary (judgment),7,punt,4,20,1
+2020_13_DEN_KC,2020,13,AFC West,KC,DEN,3439,Home,KC,Defensive Pass Interference,Discretionary (judgment),20,no_play,2,10,1
+2020_13_DEN_KC,2020,13,AFC West,KC,DEN,3804,Home,KC,Delay of Game,Procedural (pre-snap),5,no_play,4,3,1
+2020_13_LV_NYJ,2020,13,AFC West,NYJ,LV,3133,Away,LV,Defensive Pass Interference,Discretionary (judgment),1,no_play,NA,0,1
+2020_13_LV_NYJ,2020,13,AFC West,NYJ,LV,3293,Away,LV,Unnecessary Roughness,Discretionary (judgment),15,run,1,10,1
+2020_13_LV_NYJ,2020,13,AFC West,NYJ,LV,3648,Home,NYJ,Defensive Holding,Discretionary (judgment),5,no_play,3,5,1
+2020_13_LV_NYJ,2020,13,AFC West,NYJ,LV,3762,Home,NYJ,Defensive Holding,Discretionary (judgment),5,no_play,4,8,1
+2020_13_NE_LAC,2020,13,AFC West,LAC,NE,3364,Away,NE,Defensive Holding,Discretionary (judgment),5,no_play,1,10,1
+2020_14_ATL_LAC,2020,14,AFC West,LAC,ATL,2925,Away,ATL,Intentional Grounding,Other,10,pass,3,1,1
+2020_14_ATL_LAC,2020,14,AFC West,LAC,ATL,3027,Away,ATL,Defensive Holding,Discretionary (judgment),5,no_play,3,1,1
+2020_14_ATL_LAC,2020,14,AFC West,LAC,ATL,3401,Away,ATL,Offensive Holding,Discretionary (judgment),10,no_play,2,7,1
+2020_14_ATL_LAC,2020,14,AFC West,LAC,ATL,3718,Home,LAC,Unnecessary Roughness,Discretionary (judgment),15,pass,1,10,1
+2020_14_DEN_CAR,2020,14,AFC West,CAR,DEN,3291,Home,CAR,Delay of Game,Procedural (pre-snap),5,no_play,3,7,1
+2020_14_DEN_CAR,2020,14,AFC West,CAR,DEN,3509,Away,DEN,Defensive Pass Interference,Discretionary (judgment),13,no_play,1,10,1
+2020_14_DEN_CAR,2020,14,AFC West,CAR,DEN,3782,Home,CAR,Offensive Holding,Discretionary (judgment),10,punt,4,12,1
+2020_14_IND_LV,2020,14,AFC West,LV,IND,3109,Home,LV,Neutral Zone Infraction,Procedural (pre-snap),4,no_play,3,2,1
+2020_14_IND_LV,2020,14,AFC West,LV,IND,3149,Home,LV,Defensive Offside,Other,5,extra_point,NA,0,1
+2020_14_IND_LV,2020,14,AFC West,LV,IND,3274,Away,IND,False Start,Procedural (pre-snap),5,no_play,3,8,1
+2020_14_IND_LV,2020,14,AFC West,LV,IND,3654,Away,IND,Lowering the Head to Initiate Contact,Discretionary (judgment),15,pass,1,10,1
+2020_14_KC_MIA,2020,14,AFC West,MIA,KC,3409,Away,KC,False Start,Procedural (pre-snap),5,no_play,3,1,1
+2020_14_KC_MIA,2020,14,AFC West,MIA,KC,3756,Away,KC,Defensive Offside,Other,4,no_play,1,8,1
+2020_14_KC_MIA,2020,14,AFC West,MIA,KC,3791,Away,KC,Defensive Pass Interference,Discretionary (judgment),3,no_play,1,4,1
+2020_14_KC_MIA,2020,14,AFC West,MIA,KC,3847,Away,KC,Defensive Pass Interference,Discretionary (judgment),1,no_play,2,2,1
+2020_14_KC_MIA,2020,14,AFC West,MIA,KC,3958,Home,MIA,Face Mask,Discretionary (judgment),15,pass,2,10,1
+2020_14_KC_MIA,2020,14,AFC West,MIA,KC,4308,Away,KC,Defensive Pass Interference,Discretionary (judgment),18,no_play,3,1,1
+2020_15_KC_NO,2020,15,AFC West,NO,KC,3794,Home,NO,Disqualification,Other,13,pass,2,9,1
+2020_15_KC_NO,2020,15,AFC West,NO,KC,4875,Home,NO,Face Mask,Discretionary (judgment),15,run,2,5,1
+2020_15_LAC_LV,2020,15,AFC West,LV,LAC,2733,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_16_ATL_KC,2020,16,AFC West,KC,ATL,3242,Away,ATL,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_16_ATL_KC,2020,16,AFC West,KC,ATL,3566,Home,KC,Illegal Block Above the Waist,Discretionary (judgment),10,pass,3,10,1
+2020_16_ATL_KC,2020,16,AFC West,KC,ATL,3812,Home,KC,Defensive Holding,Discretionary (judgment),5,no_play,1,10,1
+2020_16_ATL_KC,2020,16,AFC West,KC,ATL,3965,Home,KC,Defensive Offside,Other,5,no_play,1,10,1
+2020_16_DEN_LAC,2020,16,AFC West,LAC,DEN,2800,Home,LAC,Delay of Game,Procedural (pre-snap),5,no_play,4,2,1
+2020_16_DEN_LAC,2020,16,AFC West,LAC,DEN,3477,Home,LAC,Offensive Holding,Discretionary (judgment),10,kickoff,NA,0,1
+2020_16_DEN_LAC,2020,16,AFC West,LAC,DEN,3510,Home,LAC,False Start,Procedural (pre-snap),5,no_play,1,10,1
+2020_16_DEN_LAC,2020,16,AFC West,LAC,DEN,3668,Away,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,1
+2020_16_MIA_LV,2020,16,AFC West,LV,MIA,3335,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_16_MIA_LV,2020,16,AFC West,LV,MIA,3562,Away,MIA,Defensive Pass Interference,Discretionary (judgment),49,no_play,2,6,1
+2020_16_MIA_LV,2020,16,AFC West,LV,MIA,3674,Away,MIA,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,1,1
+2020_16_MIA_LV,2020,16,AFC West,LV,MIA,3845,Home,LV,Roughing the Passer,Discretionary (judgment),15,pass,1,10,1
+2020_17_LAC_KC,2020,17,AFC West,KC,LAC,3317,Home,KC,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,4,1
+2020_17_LAC_KC,2020,17,AFC West,KC,LAC,3442,Home,KC,Face Mask,Discretionary (judgment),15,run,2,4,1
+2020_17_LV_DEN,2020,17,AFC West,DEN,LV,3401,Away,LV,Offensive Pass Interference,Discretionary (judgment),10,no_play,1,10,1
+2020_17_LV_DEN,2020,17,AFC West,DEN,LV,3529,Away,LV,Offensive Holding,Discretionary (judgment),10,punt,4,18,1
+2020_17_LV_DEN,2020,17,AFC West,DEN,LV,3782,Home,DEN,Unnecessary Roughness,Discretionary (judgment),8,kickoff,NA,0,1
+2020_17_LV_DEN,2020,17,AFC West,DEN,LV,3900,Away,LV,Defensive Offside,Other,5,extra_point,NA,0,1
+2020_17_LV_DEN,2020,17,AFC West,DEN,LV,4226,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,1
+2020_17_LV_DEN,2020,17,AFC West,DEN,LV,4626,Away,LV,Defensive Delay of Game,Procedural (pre-snap),5,pass,1,10,1
+2021_01_BAL_LV,2021,1,AFC West,LV,BAL,3120,Home,LV,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2021_01_BAL_LV,2021,1,AFC West,LV,BAL,3780,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_01_CLE_KC,2021,1,AFC West,KC,CLE,3358,Away,CLE,Illegal Shift,Procedural (pre-snap),5,no_play,1,10,0
+2021_01_DEN_NYG,2021,1,AFC West,NYG,DEN,2804,Away,DEN,Unnecessary Roughness,Discretionary (judgment),15,run,2,7,0
+2021_01_DEN_NYG,2021,1,AFC West,NYG,DEN,3014,Away,DEN,Defensive Pass Interference,Discretionary (judgment),6,no_play,3,4,0
+2021_01_DEN_NYG,2021,1,AFC West,NYG,DEN,3181,Home,NYG,Roughing the Passer,Discretionary (judgment),15,pass,3,4,0
+2021_01_DEN_NYG,2021,1,AFC West,NYG,DEN,3259,Away,DEN,Unnecessary Roughness,Discretionary (judgment),15,kickoff,NA,0,0
+2021_01_LAC_WAS,2021,1,AFC West,WAS,LAC,3308,Home,WAS,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2021_01_LAC_WAS,2021,1,AFC West,WAS,LAC,3696,Away,LAC,Roughing the Passer,Discretionary (judgment),15,no_play,3,4,0
+2021_01_LAC_WAS,2021,1,AFC West,WAS,LAC,3815,Home,WAS,Low Block,Other,15,no_play,2,5,0
+2021_01_LAC_WAS,2021,1,AFC West,WAS,LAC,3895,Home,WAS,False Start,Procedural (pre-snap),5,no_play,4,7,0
+2021_01_LAC_WAS,2021,1,AFC West,WAS,LAC,3918,Home,WAS,Offensive Holding,Discretionary (judgment),10,punt,4,12,0
+2021_01_LAC_WAS,2021,1,AFC West,WAS,LAC,3992,Away,LAC,Illegal Use of Hands,Discretionary (judgment),10,no_play,2,6,0
+2021_02_DAL_LAC,2021,2,AFC West,LAC,DAL,3660,Home,LAC,Illegal Shift,Procedural (pre-snap),5,no_play,1,2,0
+2021_02_DAL_LAC,2021,2,AFC West,LAC,DAL,3801,Away,DAL,Offensive Holding,Discretionary (judgment),10,kickoff,NA,0,0
+2021_02_DEN_JAX,2021,2,AFC West,JAX,DEN,3135,Home,JAX,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2021_02_DEN_JAX,2021,2,AFC West,JAX,DEN,3158,Away,DEN,Roughing the Passer,Discretionary (judgment),15,no_play,3,10,0
+2021_02_DEN_JAX,2021,2,AFC West,JAX,DEN,3239,Home,JAX,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2021_02_DEN_JAX,2021,2,AFC West,JAX,DEN,3336,Home,JAX,Defensive Pass Interference,Discretionary (judgment),35,no_play,1,10,0
+2021_02_DEN_JAX,2021,2,AFC West,JAX,DEN,3465,Away,DEN,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2021_02_DEN_JAX,2021,2,AFC West,JAX,DEN,3630,Home,JAX,Delay of Game,Procedural (pre-snap),5,kickoff,NA,0,0
+2021_02_KC_BAL,2021,2,AFC West,BAL,KC,3114,Home,BAL,Ineligible Downfield Pass,Other,5,no_play,NA,0,0
+2021_02_KC_BAL,2021,2,AFC West,BAL,KC,3428,Away,KC,Illegal Contact,Discretionary (judgment),5,no_play,1,10,0
+2021_03_LAC_KC,2021,3,AFC West,KC,LAC,3552,Away,LAC,False Start,Procedural (pre-snap),5,no_play,1,6,0
+2021_03_LAC_KC,2021,3,AFC West,KC,LAC,3642,Home,KC,Defensive Pass Interference,Discretionary (judgment),4,no_play,3,5,0
+2021_03_LAC_KC,2021,3,AFC West,KC,LAC,3697,Away,LAC,Illegal Shift,Procedural (pre-snap),5,no_play,2,1,0
+2021_03_LAC_KC,2021,3,AFC West,KC,LAC,4089,Away,LAC,False Start,Procedural (pre-snap),5,no_play,4,4,0
+2021_03_LAC_KC,2021,3,AFC West,KC,LAC,4112,Home,KC,Defensive Pass Interference,Discretionary (judgment),15,no_play,4,9,0
+2021_03_LAC_KC,2021,3,AFC West,KC,LAC,4253,Away,LAC,Defensive Holding,Discretionary (judgment),5,run,2,10,0
+2021_03_MIA_LV,2021,3,AFC West,LV,MIA,3549,Home,LV,Roughing the Passer,Discretionary (judgment),15,no_play,3,7,0
+2021_03_MIA_LV,2021,3,AFC West,LV,MIA,3926,Away,MIA,False Start,Procedural (pre-snap),5,no_play,4,3,0
+2021_03_MIA_LV,2021,3,AFC West,LV,MIA,4062,Home,LV,Defensive Pass Interference,Discretionary (judgment),26,no_play,2,1,0
+2021_03_NYJ_DEN,2021,3,AFC West,DEN,NYJ,2790,Home,DEN,Illegal Formation,Procedural (pre-snap),4,no_play,2,8,0
+2021_03_NYJ_DEN,2021,3,AFC West,DEN,NYJ,2835,Away,NYJ,Roughing the Passer,Discretionary (judgment),15,pass,2,12,0
+2021_03_NYJ_DEN,2021,3,AFC West,DEN,NYJ,3497,Home,DEN,False Start,Procedural (pre-snap),6,no_play,3,2,0
+2021_04_BAL_DEN,2021,4,AFC West,DEN,BAL,2964,Away,BAL,Face Mask,Discretionary (judgment),15,no_play,1,10,0
+2021_04_BAL_DEN,2021,4,AFC West,DEN,BAL,3379,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,3,13,0
+2021_04_BAL_DEN,2021,4,AFC West,DEN,BAL,3532,Away,BAL,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_04_KC_PHI,2021,4,AFC West,PHI,KC,3254,Away,KC,Unnecessary Roughness,Discretionary (judgment),15,no_play,1,10,0
+2021_04_KC_PHI,2021,4,AFC West,PHI,KC,3554,Home,PHI,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,6,0
+2021_04_KC_PHI,2021,4,AFC West,PHI,KC,3861,Home,PHI,Illegal Touch Pass,Other,0,pass,1,10,0
+2021_04_KC_PHI,2021,4,AFC West,PHI,KC,4138,Away,KC,Illegal Formation,Procedural (pre-snap),5,no_play,3,1,0
+2021_04_LV_LAC,2021,4,AFC West,LAC,LV,3805,Home,LAC,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,1,10,0
+2021_04_LV_LAC,2021,4,AFC West,LAC,LV,3989,Home,LAC,False Start,Procedural (pre-snap),5,no_play,3,3,0
+2021_05_BUF_KC,2021,5,AFC West,KC,BUF,3771,Away,BUF,Offensive Holding,Discretionary (judgment),8,no_play,3,9,0
+2021_05_BUF_KC,2021,5,AFC West,KC,BUF,3808,Home,KC,Roughing the Passer,Discretionary (judgment),15,no_play,3,17,0
+2021_05_BUF_KC,2021,5,AFC West,KC,BUF,4315,Away,BUF,Unnecessary Roughness,Discretionary (judgment),15,no_play,3,6,0
+2021_05_BUF_KC,2021,5,AFC West,KC,BUF,4348,Away,BUF,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,1,10,0
+2021_05_CHI_LV,2021,5,AFC West,LV,CHI,3089,Away,CHI,Unnecessary Roughness,Discretionary (judgment),14,run,2,6,0
+2021_05_CHI_LV,2021,5,AFC West,LV,CHI,3212,Away,CHI,Unnecessary Roughness,Discretionary (judgment),2,no_play,2,3,0
+2021_05_CHI_LV,2021,5,AFC West,LV,CHI,3298,Home,LV,Defensive Pass Interference,Discretionary (judgment),14,no_play,1,10,0
+2021_05_CHI_LV,2021,5,AFC West,LV,CHI,3352,Away,CHI,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,3,0
+2021_05_CHI_LV,2021,5,AFC West,LV,CHI,3662,Home,LV,False Start,Procedural (pre-snap),5,no_play,3,12,0
+2021_05_CHI_LV,2021,5,AFC West,LV,CHI,3957,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_05_CLE_LAC,2021,5,AFC West,LAC,CLE,2944,Away,CLE,Offensive Holding,Discretionary (judgment),10,no_play,2,9,0
+2021_05_CLE_LAC,2021,5,AFC West,LAC,CLE,3438,Away,CLE,Defensive Pass Interference,Discretionary (judgment),33,no_play,4,4,0
+2021_05_CLE_LAC,2021,5,AFC West,LAC,CLE,3471,Home,LAC,Ineligible Downfield Pass,Other,5,no_play,1,10,0
+2021_05_CLE_LAC,2021,5,AFC West,LAC,CLE,3662,Home,LAC,Face Mask,Discretionary (judgment),15,pass,1,10,0
+2021_05_CLE_LAC,2021,5,AFC West,LAC,CLE,3964,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,2,7,0
+2021_05_DEN_PIT,2021,5,AFC West,PIT,DEN,2974,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,2,3,0
+2021_05_DEN_PIT,2021,5,AFC West,PIT,DEN,3144,Home,PIT,Offensive Holding,Discretionary (judgment),10,no_play,2,6,0
+2021_06_KC_WAS,2021,6,AFC West,WAS,KC,3363,Home,WAS,Defensive Holding,Discretionary (judgment),4,no_play,1,7,0
+2021_06_KC_WAS,2021,6,AFC West,WAS,KC,3418,Home,WAS,Defensive Offside,Other,5,extra_point,NA,0,0
+2021_06_LAC_BAL,2021,6,AFC West,BAL,LAC,3080,Away,LAC,Offensive Pass Interference,Discretionary (judgment),10,no_play,2,11,0
+2021_06_LAC_BAL,2021,6,AFC West,BAL,LAC,3137,Away,LAC,Offensive Holding,Discretionary (judgment),10,no_play,3,16,0
+2021_06_LV_DEN,2021,6,AFC West,DEN,LV,3248,Home,DEN,Illegal Blindside Block,Other,15,pass,2,9,0
+2021_06_LV_DEN,2021,6,AFC West,DEN,LV,3539,Away,LV,False Start,Procedural (pre-snap),4,no_play,3,1,0
+2021_06_LV_DEN,2021,6,AFC West,DEN,LV,3808,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,9,0
+2021_07_DEN_CLE,2021,7,AFC West,CLE,DEN,3073,Home,CLE,Illegal Formation,Procedural (pre-snap),5,punt,4,7,0
+2021_07_DEN_CLE,2021,7,AFC West,CLE,DEN,3125,Home,CLE,Face Mask,Discretionary (judgment),15,pass,2,10,0
+2021_07_DEN_CLE,2021,7,AFC West,CLE,DEN,3932,Home,CLE,Illegal Motion,Other,5,no_play,3,2,0
+2021_07_KC_TEN,2021,7,AFC West,TEN,KC,3280,Home,TEN,Defensive Holding,Discretionary (judgment),5,run,2,10,0
+2021_07_KC_TEN,2021,7,AFC West,TEN,KC,4123,Home,TEN,Defensive Offside,Other,5,no_play,2,10,0
+2021_07_PHI_LV,2021,7,AFC West,LV,PHI,3674,Home,LV,Delay of Game,Procedural (pre-snap),5,no_play,4,5,0
+2021_08_NE_LAC,2021,8,AFC West,LAC,NE,3021,Home,LAC,Illegal Block Above the Waist,Discretionary (judgment),6,punt,4,2,0
+2021_08_NE_LAC,2021,8,AFC West,LAC,NE,3078,Home,LAC,Offensive Holding,Discretionary (judgment),4,no_play,2,8,0
+2021_08_NE_LAC,2021,8,AFC West,LAC,NE,3354,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,2,10,0
+2021_08_NE_LAC,2021,8,AFC West,LAC,NE,4245,Away,NE,Delay of Game,Procedural (pre-snap),5,no_play,4,6,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,3285,Home,KC,Illegal Formation,Procedural (pre-snap),5,extra_point,NA,0,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,3327,Home,KC,Offensive Holding,Discretionary (judgment),10,pass,1,10,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,3497,Away,NYG,Unnecessary Roughness,Discretionary (judgment),15,run,1,10,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,3796,Away,NYG,Taunting,Discretionary (judgment),15,pass,3,1,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,3876,Home,KC,Defensive Holding,Discretionary (judgment),5,no_play,3,4,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,3977,Away,NYG,Illegal Touch Kick,Other,5,punt,4,7,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,4016,Home,KC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,4071,Away,NYG,Defensive Offside,Other,5,no_play,2,20,0
+2021_08_NYG_KC,2021,8,AFC West,KC,NYG,4113,Away,NYG,Face Mask,Discretionary (judgment),15,pass,2,15,0
+2021_08_WAS_DEN,2021,8,AFC West,DEN,WAS,2565,Away,WAS,Roughing the Passer,Discretionary (judgment),15,pass,2,12,0
+2021_09_DEN_DAL,2021,9,AFC West,DAL,DEN,3041,Home,DAL,Illegal Use of Hands,Discretionary (judgment),10,no_play,1,10,0
+2021_09_DEN_DAL,2021,9,AFC West,DAL,DEN,3098,Home,DAL,Offensive Holding,Discretionary (judgment),10,no_play,2,2,0
+2021_09_DEN_DAL,2021,9,AFC West,DAL,DEN,3494,Home,DAL,False Start,Procedural (pre-snap),5,no_play,2,1,0
+2021_09_GB_KC,2021,9,AFC West,KC,GB,3136,Home,KC,Defensive Pass Interference,Discretionary (judgment),3,no_play,1,10,0
+2021_09_GB_KC,2021,9,AFC West,KC,GB,4021,Home,KC,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2021_09_LAC_PHI,2021,9,AFC West,PHI,LAC,2879,Home,PHI,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,6,0
+2021_09_LAC_PHI,2021,9,AFC West,PHI,LAC,3478,Away,LAC,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2021_09_LV_NYG,2021,9,AFC West,NYG,LV,2957,Away,LV,Unnecessary Roughness,Discretionary (judgment),15,pass,1,10,0
+2021_09_LV_NYG,2021,9,AFC West,NYG,LV,3190,Away,LV,Defensive Pass Interference,Discretionary (judgment),17,no_play,2,13,0
+2021_10_KC_LV,2021,10,AFC West,LV,KC,3295,Home,LV,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,1,10,0
+2021_10_KC_LV,2021,10,AFC West,LV,KC,3473,Home,LV,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,NA,0,0
+2021_10_KC_LV,2021,10,AFC West,LV,KC,3820,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,10,0
+2021_10_KC_LV,2021,10,AFC West,LV,KC,3893,Away,KC,Defensive Offside,Other,5,no_play,4,25,0
+2021_10_MIN_LAC,2021,10,AFC West,LAC,MIN,3951,Away,MIN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_10_MIN_LAC,2021,10,AFC West,LAC,MIN,4102,Away,MIN,Face Mask,Discretionary (judgment),15,no_play,1,10,0
+2021_10_PHI_DEN,2021,10,AFC West,DEN,PHI,3642,Away,PHI,Defensive Pass Interference,Discretionary (judgment),35,no_play,2,1,0
+2021_11_CIN_LV,2021,11,AFC West,LV,CIN,2823,Home,LV,Defensive Too Many Men on Field,Other,5,no_play,1,10,0
+2021_11_CIN_LV,2021,11,AFC West,LV,CIN,3099,Home,LV,Unnecessary Roughness,Discretionary (judgment),15,pass,2,3,0
+2021_11_CIN_LV,2021,11,AFC West,LV,CIN,3288,Away,CIN,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,10,0
+2021_11_DAL_KC,2021,11,AFC West,KC,DAL,3180,Away,DAL,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2021_11_DAL_KC,2021,11,AFC West,KC,DAL,3310,Away,DAL,Unnecessary Roughness,Discretionary (judgment),15,pass,1,10,0
+2021_11_PIT_LAC,2021,11,AFC West,LAC,PIT,3297,Home,LAC,Defensive Pass Interference,Discretionary (judgment),4,no_play,4,5,0
+2021_11_PIT_LAC,2021,11,AFC West,LAC,PIT,3511,Away,PIT,Unnecessary Roughness,Discretionary (judgment),6,run,3,5,0
+2021_11_PIT_LAC,2021,11,AFC West,LAC,PIT,3921,Home,LAC,Roughing the Passer,Discretionary (judgment),6,no_play,1,10,0
+2021_11_PIT_LAC,2021,11,AFC West,LAC,PIT,4475,Away,PIT,Delay of Game,Procedural (pre-snap),3,no_play,4,29,0
+2021_12_LAC_DEN,2021,12,AFC West,DEN,LAC,3026,Away,LAC,Ineligible Downfield Pass,Other,5,no_play,3,9,0
+2021_12_LAC_DEN,2021,12,AFC West,DEN,LAC,3239,Away,LAC,Roughing the Passer,Discretionary (judgment),5,pass,1,10,0
+2021_12_LV_DAL,2021,12,AFC West,DAL,LV,3597,Home,DAL,Offensive Holding,Discretionary (judgment),10,no_play,3,3,0
+2021_12_LV_DAL,2021,12,AFC West,DAL,LV,3721,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_12_LV_DAL,2021,12,AFC West,DAL,LV,3803,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,6,0
+2021_12_LV_DAL,2021,12,AFC West,DAL,LV,4097,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,6,0
+2021_12_LV_DAL,2021,12,AFC West,DAL,LV,4175,Away,LV,Delay of Game,Procedural (pre-snap),5,no_play,4,12,0
+2021_12_LV_DAL,2021,12,AFC West,DAL,LV,4420,Away,LV,False Start,Procedural (pre-snap),5,no_play,2,5,0
+2021_13_DEN_KC,2021,13,AFC West,KC,DEN,2963,Home,KC,Defensive Offside,Other,5,no_play,1,10,0
+2021_13_DEN_KC,2021,13,AFC West,KC,DEN,3343,Away,DEN,Offensive Pass Interference,Discretionary (judgment),10,no_play,1,10,0
+2021_13_DEN_KC,2021,13,AFC West,KC,DEN,3619,Home,KC,False Start,Procedural (pre-snap),5,no_play,3,13,0
+2021_13_DEN_KC,2021,13,AFC West,KC,DEN,3843,Away,DEN,Illegal Formation,Procedural (pre-snap),5,no_play,3,3,0
+2021_13_LAC_CIN,2021,13,AFC West,CIN,LAC,3365,Away,LAC,False Start,Procedural (pre-snap),5,no_play,NA,0,0
+2021_13_LAC_CIN,2021,13,AFC West,CIN,LAC,3655,Away,LAC,Horse Collar Tackle,Discretionary (judgment),15,pass,2,15,0
+2021_13_LAC_CIN,2021,13,AFC West,CIN,LAC,3785,Home,CIN,Illegal Shift,Procedural (pre-snap),5,no_play,2,10,0
+2021_13_WAS_LV,2021,13,AFC West,LV,WAS,2905,Away,WAS,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2021_13_WAS_LV,2021,13,AFC West,LV,WAS,2938,Away,WAS,Roughing the Passer,Discretionary (judgment),13,pass,1,10,0
+2021_13_WAS_LV,2021,13,AFC West,LV,WAS,2994,Away,WAS,Defensive Pass Interference,Discretionary (judgment),9,no_play,2,8,0
+2021_13_WAS_LV,2021,13,AFC West,LV,WAS,3122,Home,LV,Defensive Offside,Other,5,no_play,2,7,0
+2021_14_DET_DEN,2021,14,AFC West,DEN,DET,2859,Home,DEN,Unnecessary Roughness,Discretionary (judgment),8,pass,4,4,0
+2021_14_DET_DEN,2021,14,AFC West,DEN,DET,3622,Away,DET,Unsportsmanlike Conduct,Discretionary (judgment),15,extra_point,NA,0,0
+2021_14_LV_KC,2021,14,AFC West,KC,LV,3317,Away,LV,Defensive Offside,Other,5,no_play,3,6,0
+2021_14_NYG_LAC,2021,14,AFC West,LAC,NYG,3370,Home,LAC,Defensive Offside,Other,5,no_play,2,1,0
+2021_14_NYG_LAC,2021,14,AFC West,LAC,NYG,3693,Home,LAC,Delay of Game,Procedural (pre-snap),5,no_play,4,4,0
+2021_14_NYG_LAC,2021,14,AFC West,LAC,NYG,3780,Home,LAC,Roughing the Passer,Discretionary (judgment),15,no_play,1,10,0
+2021_15_CIN_DEN,2021,15,AFC West,DEN,CIN,3000,Away,CIN,Defensive Pass Interference,Discretionary (judgment),13,no_play,3,11,0
+2021_15_CIN_DEN,2021,15,AFC West,DEN,CIN,3403,Home,DEN,Illegal Block Above the Waist,Discretionary (judgment),5,punt,4,4,0
+2021_15_CIN_DEN,2021,15,AFC West,DEN,CIN,3531,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,2,8,0
+2021_15_CIN_DEN,2021,15,AFC West,DEN,CIN,3923,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_15_CIN_DEN,2021,15,AFC West,DEN,CIN,3997,Away,CIN,Defensive Offside,Other,5,no_play,3,29,0
+2021_15_KC_LAC,2021,15,AFC West,LAC,KC,3018,Away,KC,Defensive Pass Interference,Discretionary (judgment),15,no_play,1,10,0
+2021_15_KC_LAC,2021,15,AFC West,LAC,KC,3479,Home,LAC,Roughing the Passer,Discretionary (judgment),15,pass,NA,0,0
+2021_15_KC_LAC,2021,15,AFC West,LAC,KC,4121,Home,LAC,Illegal Shift,Procedural (pre-snap),5,no_play,2,10,0
+2021_15_LV_CLE,2021,15,AFC West,CLE,LV,3284,Away,LV,Delay of Game,Procedural (pre-snap),5,no_play,4,1,0
+2021_15_LV_CLE,2021,15,AFC West,CLE,LV,3568,Home,CLE,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_15_LV_CLE,2021,15,AFC West,CLE,LV,4087,Away,LV,Offensive Holding,Discretionary (judgment),10,no_play,2,1,0
+2021_16_LAC_HOU,2021,16,AFC West,HOU,LAC,3084,Home,HOU,Illegal Use of Hands,Discretionary (judgment),5,run,1,10,0
+2021_17_DEN_LAC,2021,17,AFC West,LAC,DEN,2977,Away,DEN,Illegal Formation,Procedural (pre-snap),4,no_play,4,1,0
+2021_17_DEN_LAC,2021,17,AFC West,LAC,DEN,3463,Home,LAC,Roughing the Passer,Discretionary (judgment),6,no_play,1,10,0
+2021_17_DEN_LAC,2021,17,AFC West,LAC,DEN,3523,Home,LAC,Defensive Offside,Other,5,extra_point,NA,0,0
+2021_17_KC_CIN,2021,17,AFC West,CIN,KC,3082,Away,KC,Defensive Pass Interference,Discretionary (judgment),11,no_play,3,3,0
+2021_17_KC_CIN,2021,17,AFC West,CIN,KC,3163,Home,CIN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2021_17_KC_CIN,2021,17,AFC West,CIN,KC,3224,Away,KC,Horse Collar Tackle,Discretionary (judgment),8,pass,2,11,0
+2021_17_KC_CIN,2021,17,AFC West,CIN,KC,3664,Away,KC,Encroachment,Other,5,no_play,2,1,0
+2021_17_KC_CIN,2021,17,AFC West,CIN,KC,3740,Home,CIN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2021_17_KC_CIN,2021,17,AFC West,CIN,KC,4092,Away,KC,Illegal Use of Hands,Discretionary (judgment),0,no_play,4,1,0
+2021_17_LV_IND,2021,17,AFC West,IND,LV,3081,Home,IND,Offensive Holding,Discretionary (judgment),10,no_play,2,5,0
+2021_17_LV_IND,2021,17,AFC West,IND,LV,3201,Away,LV,Defensive Pass Interference,Discretionary (judgment),11,no_play,3,9,0
+2021_18_KC_DEN,2021,18,AFC West,DEN,KC,3261,Home,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2021_18_KC_DEN,2021,18,AFC West,DEN,KC,3815,Away,KC,False Start,Procedural (pre-snap),5,no_play,3,3,0
+2021_18_LAC_LV,2021,18,AFC West,LV,LAC,3938,Away,LAC,Offensive Holding,Discretionary (judgment),10,punt,4,16,0
+2021_18_LAC_LV,2021,18,AFC West,LV,LAC,4150,Home,LV,Defensive Holding,Discretionary (judgment),5,no_play,4,10,0
+2022_01_DEN_SEA,2022,1,AFC West,SEA,DEN,3359,Away,DEN,False Start,Procedural (pre-snap),5,no_play,2,3,0
+2022_01_KC_ARI,2022,1,AFC West,ARI,KC,3734,Away,KC,Offensive Holding,Discretionary (judgment),10,kickoff,NA,0,0
+2022_01_LV_LAC,2022,1,AFC West,LAC,LV,2783,Home,LAC,False Start,Procedural (pre-snap),0,no_play,3,11,0
+2022_01_LV_LAC,2022,1,AFC West,LAC,LV,3218,Home,LAC,Defensive Pass Interference,Discretionary (judgment),1,no_play,NA,0,0
+2022_01_LV_LAC,2022,1,AFC West,LAC,LV,3243,Away,LV,False Start,Procedural (pre-snap),5,no_play,NA,0,0
+2022_01_LV_LAC,2022,1,AFC West,LAC,LV,3651,Home,LAC,Illegal Formation,Procedural (pre-snap),5,no_play,1,10,0
+2022_02_ARI_LV,2022,2,AFC West,LV,ARI,3219,Away,ARI,Offensive Too Many Men on Field,Other,5,no_play,2,9,0
+2022_02_ARI_LV,2022,2,AFC West,LV,ARI,3719,Home,LV,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2022_02_ARI_LV,2022,2,AFC West,LV,ARI,3970,Home,LV,Defensive Holding,Discretionary (judgment),3,no_play,4,4,0
+2022_02_ARI_LV,2022,2,AFC West,LV,ARI,4098,Away,ARI,Delay of Game,Procedural (pre-snap),5,no_play,NA,0,0
+2022_02_HOU_DEN,2022,2,AFC West,DEN,HOU,3400,Home,DEN,Illegal Contact,Discretionary (judgment),5,no_play,2,10,0
+2022_02_HOU_DEN,2022,2,AFC West,DEN,HOU,3592,Away,HOU,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,2,16,0
+2022_02_HOU_DEN,2022,2,AFC West,DEN,HOU,4030,Home,DEN,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2022_02_LAC_KC,2022,2,AFC West,KC,LAC,2936,Home,KC,Unnecessary Roughness,Discretionary (judgment),15,kickoff,NA,0,0
+2022_02_LAC_KC,2022,2,AFC West,KC,LAC,3266,Away,LAC,False Start,Procedural (pre-snap),5,no_play,4,4,0
+2022_02_LAC_KC,2022,2,AFC West,KC,LAC,3293,Home,KC,Unnecessary Roughness,Discretionary (judgment),15,punt,4,9,0
+2022_02_LAC_KC,2022,2,AFC West,KC,LAC,3626,Away,LAC,Face Mask,Discretionary (judgment),15,run,1,10,0
+2022_03_JAX_LAC,2022,3,AFC West,LAC,JAX,3874,Away,JAX,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2022_03_KC_IND,2022,3,AFC West,IND,KC,3534,Away,KC,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,3,6,0
+2022_03_KC_IND,2022,3,AFC West,IND,KC,3683,Home,IND,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_03_KC_IND,2022,3,AFC West,IND,KC,3833,Home,IND,Unnecessary Roughness,Discretionary (judgment),15,kickoff,NA,0,0
+2022_03_LV_TEN,2022,3,AFC West,TEN,LV,2776,Home,TEN,Unnecessary Roughness,Discretionary (judgment),14,pass,1,10,0
+2022_03_LV_TEN,2022,3,AFC West,TEN,LV,3091,Away,LV,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,1,10,0
+2022_03_LV_TEN,2022,3,AFC West,TEN,LV,3497,Away,LV,Delay of Game,Procedural (pre-snap),5,no_play,4,10,0
+2022_03_LV_TEN,2022,3,AFC West,TEN,LV,3689,Home,TEN,Defensive Holding,Discretionary (judgment),5,no_play,4,10,0
+2022_04_DEN_LV,2022,4,AFC West,LV,DEN,2861,Home,LV,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,9,0
+2022_04_DEN_LV,2022,4,AFC West,LV,DEN,3127,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_04_DEN_LV,2022,4,AFC West,LV,DEN,3160,Away,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,20,0
+2022_04_DEN_LV,2022,4,AFC West,LV,DEN,3193,Home,LV,Defensive Too Many Men on Field,Other,5,no_play,1,30,0
+2022_04_DEN_LV,2022,4,AFC West,LV,DEN,3291,Home,LV,Illegal Formation,Procedural (pre-snap),5,extra_point,NA,0,0
+2022_04_KC_TB,2022,4,AFC West,TB,KC,3484,Home,TB,Offensive Pass Interference,Discretionary (judgment),10,no_play,3,6,0
+2022_04_KC_TB,2022,4,AFC West,TB,KC,3519,Home,TB,Offensive Holding,Discretionary (judgment),10,no_play,3,16,0
+2022_04_KC_TB,2022,4,AFC West,TB,KC,3997,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,3,7,0
+2022_04_LAC_HOU,2022,4,AFC West,HOU,LAC,2886,Home,HOU,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2022_04_LAC_HOU,2022,4,AFC West,HOU,LAC,2981,Home,HOU,Illegal Block Above the Waist,Discretionary (judgment),7,punt,4,12,0
+2022_04_LAC_HOU,2022,4,AFC West,HOU,LAC,3563,Home,HOU,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2022_04_LAC_HOU,2022,4,AFC West,HOU,LAC,3751,Home,HOU,Unnecessary Roughness,Discretionary (judgment),15,pass,4,16,0
+2022_04_LAC_HOU,2022,4,AFC West,HOU,LAC,3858,Away,LAC,Delay of Game,Procedural (pre-snap),5,no_play,4,14,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,3166,Home,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,3282,Away,IND,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,3314,Home,DEN,Unnecessary Roughness,Discretionary (judgment),15,pass,1,20,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,3543,Home,DEN,Defensive Offside,Other,5,no_play,1,10,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,3597,Away,IND,Ineligible Downfield Pass,Other,5,no_play,2,7,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,3786,Home,DEN,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,4152,Home,DEN,Defensive Offside,Other,4,no_play,2,5,0
+2022_05_IND_DEN,2022,5,AFC West,DEN,IND,4259,Away,IND,Delay of Game,Procedural (pre-snap),5,no_play,3,1,0
+2022_05_LV_KC,2022,5,AFC West,KC,LV,3125,Home,KC,False Start,Procedural (pre-snap),5,no_play,3,5,0
+2022_05_LV_KC,2022,5,AFC West,KC,LV,3148,Home,KC,Illegal Motion,Other,5,no_play,3,10,0
+2022_05_LV_KC,2022,5,AFC West,KC,LV,3354,Away,LV,Defensive Holding,Discretionary (judgment),5,no_play,4,14,0
+2022_06_BUF_KC,2022,6,AFC West,KC,BUF,3293,Home,KC,Offensive Pass Interference,Discretionary (judgment),10,no_play,1,10,0
+2022_06_BUF_KC,2022,6,AFC West,KC,BUF,4031,Away,BUF,Defensive Holding,Discretionary (judgment),5,no_play,1,10,0
+2022_06_DEN_LAC,2022,6,AFC West,LAC,DEN,3338,Away,DEN,Face Mask,Discretionary (judgment),15,run,1,10,0
+2022_06_DEN_LAC,2022,6,AFC West,LAC,DEN,3415,Away,DEN,Unnecessary Roughness,Discretionary (judgment),15,run,3,1,0
+2022_06_DEN_LAC,2022,6,AFC West,LAC,DEN,3506,Away,DEN,Defensive Pass Interference,Discretionary (judgment),10,no_play,3,8,0
+2022_06_DEN_LAC,2022,6,AFC West,LAC,DEN,3539,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_07_HOU_LV,2022,7,AFC West,LV,HOU,2509,Away,HOU,Defensive Offside,Other,5,no_play,2,10,0
+2022_07_HOU_LV,2022,7,AFC West,LV,HOU,2733,Away,HOU,False Start,Procedural (pre-snap),4,no_play,4,1,0
+2022_07_HOU_LV,2022,7,AFC West,LV,HOU,2930,Away,HOU,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,4,1,0
+2022_07_KC_SF,2022,7,AFC West,SF,KC,3623,Home,SF,Offensive Holding,Discretionary (judgment),5,kickoff,NA,0,0
+2022_07_KC_SF,2022,7,AFC West,SF,KC,3655,Away,KC,Defensive Offside,Other,5,no_play,1,10,0
+2022_07_KC_SF,2022,7,AFC West,SF,KC,3819,Away,KC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_07_KC_SF,2022,7,AFC West,SF,KC,4065,Home,SF,Offensive Holding,Discretionary (judgment),10,no_play,2,2,0
+2022_07_NYJ_DEN,2022,7,AFC West,DEN,NYJ,3426,Away,NYJ,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_07_NYJ_DEN,2022,7,AFC West,DEN,NYJ,3504,Home,DEN,Defensive Pass Interference,Discretionary (judgment),19,no_play,3,17,0
+2022_07_SEA_LAC,2022,7,AFC West,LAC,SEA,3477,Home,LAC,Defensive Pass Interference,Discretionary (judgment),13,no_play,2,7,0
+2022_07_SEA_LAC,2022,7,AFC West,LAC,SEA,3929,Away,SEA,Unnecessary Roughness,Discretionary (judgment),15,pass,1,10,0
+2022_07_SEA_LAC,2022,7,AFC West,LAC,SEA,4106,Away,SEA,Defensive Offside,Other,2,no_play,4,3,0
+2022_08_LV_NO,2022,8,AFC West,NO,LV,2964,Home,NO,Offensive Holding,Discretionary (judgment),7,punt,4,16,0
+2022_09_LAC_ATL,2022,9,AFC West,ATL,LAC,2928,Away,LAC,Offensive Holding,Discretionary (judgment),10,pass,1,10,0
+2022_09_LAC_ATL,2022,9,AFC West,ATL,LAC,3454,Away,LAC,Ineligible Downfield Pass,Other,5,no_play,1,10,0
+2022_09_LV_JAX,2022,9,AFC West,JAX,LV,2737,Away,LV,Unnecessary Roughness,Discretionary (judgment),15,extra_point,NA,0,0
+2022_09_LV_JAX,2022,9,AFC West,JAX,LV,2764,Home,JAX,Offside on Free Kick,Other,5,kickoff,NA,0,0
+2022_09_LV_JAX,2022,9,AFC West,JAX,LV,3262,Away,LV,False Start,Procedural (pre-snap),5,no_play,4,7,0
+2022_09_TEN_KC,2022,9,AFC West,KC,TEN,3049,Home,KC,Offensive Holding,Discretionary (judgment),10,punt,4,4,0
+2022_09_TEN_KC,2022,9,AFC West,KC,TEN,3165,Home,KC,Player Out of Bounds on Kick,Other,5,punt,4,9,0
+2022_09_TEN_KC,2022,9,AFC West,KC,TEN,3664,Away,TEN,Defensive Holding,Discretionary (judgment),1,no_play,NA,0,0
+2022_09_TEN_KC,2022,9,AFC West,KC,TEN,4013,Home,KC,Offensive Holding,Discretionary (judgment),10,punt,4,10,0
+2022_10_DEN_TEN,2022,10,AFC West,TEN,DEN,3330,Away,DEN,Illegal Block Above the Waist,Discretionary (judgment),10,punt,4,7,0
+2022_10_DEN_TEN,2022,10,AFC West,TEN,DEN,3563,Home,TEN,False Start,Procedural (pre-snap),5,no_play,3,6,0
+2022_10_DEN_TEN,2022,10,AFC West,TEN,DEN,3702,Away,DEN,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2022_10_DEN_TEN,2022,10,AFC West,TEN,DEN,4288,Home,TEN,Defensive Offside,Other,5,no_play,4,13,0
+2022_10_IND_LV,2022,10,AFC West,LV,IND,3168,Home,LV,Defensive Offside,Other,4,no_play,2,4,0
+2022_10_IND_LV,2022,10,AFC West,LV,IND,3268,Away,IND,Tripping,Other,10,punt,4,5,0
+2022_10_IND_LV,2022,10,AFC West,LV,IND,3590,Home,LV,Illegal Block Above the Waist,Discretionary (judgment),10,no_play,1,10,0
+2022_10_LAC_SF,2022,10,AFC West,SF,LAC,3245,Home,SF,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_11_KC_LAC,2022,11,AFC West,LAC,KC,3646,Home,LAC,Defensive Holding,Discretionary (judgment),5,no_play,3,4,0
+2022_11_LV_DEN,2022,11,AFC West,DEN,LV,3109,Home,DEN,Defensive Holding,Discretionary (judgment),5,no_play,3,11,0
+2022_11_LV_DEN,2022,11,AFC West,DEN,LV,3212,Away,LV,False Start,Procedural (pre-snap),5,no_play,2,6,0
+2022_12_DEN_CAR,2022,12,AFC West,CAR,DEN,2842,Away,DEN,Unnecessary Roughness,Discretionary (judgment),15,field_goal,4,8,0
+2022_12_DEN_CAR,2022,12,AFC West,CAR,DEN,3238,Home,CAR,Defensive Holding,Discretionary (judgment),5,no_play,2,10,0
+2022_12_DEN_CAR,2022,12,AFC West,CAR,DEN,3439,Away,DEN,Delay of Game,Procedural (pre-snap),5,no_play,4,13,0
+2022_12_DEN_CAR,2022,12,AFC West,CAR,DEN,3469,Home,CAR,Roughing the Passer,Discretionary (judgment),9,no_play,4,18,0
+2022_12_LAC_ARI,2022,12,AFC West,ARI,LAC,3683,Home,ARI,Player Out of Bounds on Kick,Other,5,punt,4,7,0
+2022_12_LAC_ARI,2022,12,AFC West,ARI,LAC,3881,Away,LAC,Offensive Holding,Discretionary (judgment),10,no_play,2,2,0
+2022_12_LA_KC,2022,12,AFC West,KC,LA,3088,Away,LA,Face Mask,Discretionary (judgment),3,no_play,3,7,0
+2022_12_LA_KC,2022,12,AFC West,KC,LA,3542,Away,LA,Unnecessary Roughness,Discretionary (judgment),8,run,2,8,0
+2022_12_LV_SEA,2022,12,AFC West,SEA,LV,3432,Away,LV,Defensive Holding,Discretionary (judgment),5,no_play,3,6,0
+2022_12_LV_SEA,2022,12,AFC West,SEA,LV,3786,Away,LV,False Start,Procedural (pre-snap),5,no_play,2,7,0
+2022_13_DEN_BAL,2022,13,AFC West,BAL,DEN,3272,Home,BAL,Ineligible Downfield Pass,Other,5,no_play,2,3,0
+2022_13_DEN_BAL,2022,13,AFC West,BAL,DEN,3305,Away,DEN,Unnecessary Roughness,Discretionary (judgment),15,pass,2,8,0
+2022_13_DEN_BAL,2022,13,AFC West,BAL,DEN,3387,Away,DEN,Defensive Pass Interference,Discretionary (judgment),17,no_play,3,5,0
+2022_13_KC_CIN,2022,13,AFC West,CIN,KC,2734,Home,CIN,Ineligible Downfield Pass,Other,5,no_play,3,1,0
+2022_13_KC_CIN,2022,13,AFC West,CIN,KC,3013,Home,CIN,Offensive Holding,Discretionary (judgment),10,run,1,10,0
+2022_13_LAC_LV,2022,13,AFC West,LV,LAC,3124,Home,LV,Illegal Contact,Discretionary (judgment),5,no_play,1,10,0
+2022_13_LAC_LV,2022,13,AFC West,LV,LAC,3355,Away,LAC,False Start,Procedural (pre-snap),5,no_play,NA,0,0
+2022_14_KC_DEN,2022,14,AFC West,DEN,KC,3281,Away,KC,Defensive Pass Interference,Discretionary (judgment),40,no_play,4,4,0
+2022_14_KC_DEN,2022,14,AFC West,DEN,KC,3314,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_14_KC_DEN,2022,14,AFC West,DEN,KC,3373,Home,DEN,Offensive Holding,Discretionary (judgment),10,no_play,2,24,0
+2022_14_KC_DEN,2022,14,AFC West,DEN,KC,3492,Home,DEN,False Start,Procedural (pre-snap),5,no_play,2,2,0
+2022_14_KC_DEN,2022,14,AFC West,DEN,KC,3943,Away,KC,Unnecessary Roughness,Discretionary (judgment),15,pass,3,3,0
+2022_14_KC_DEN,2022,14,AFC West,DEN,KC,3979,Home,DEN,Defensive Offside,Other,5,no_play,1,10,0
+2022_14_LV_LA,2022,14,AFC West,LA,LV,2905,Away,LV,Defensive Offside,Other,6,no_play,4,3,0
+2022_14_LV_LA,2022,14,AFC West,LA,LV,2955,Home,LA,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_14_LV_LA,2022,14,AFC West,LA,LV,3134,Away,LV,Neutral Zone Infraction,Procedural (pre-snap),5,no_play,3,4,0
+2022_14_LV_LA,2022,14,AFC West,LA,LV,3595,Away,LV,Defensive Pass Interference,Discretionary (judgment),12,no_play,3,2,0
+2022_14_LV_LA,2022,14,AFC West,LA,LV,3637,Away,LV,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,1,10,0
+2022_14_MIA_LAC,2022,14,AFC West,LAC,MIA,3368,Away,MIA,Intentional Grounding,Other,10,pass,2,9,0
+2022_14_MIA_LAC,2022,14,AFC West,LAC,MIA,3889,Home,LAC,Illegal Contact,Discretionary (judgment),5,no_play,1,10,0
+2022_15_ARI_DEN,2022,15,AFC West,DEN,ARI,3140,Away,ARI,Defensive Too Many Men on Field,Other,5,no_play,3,1,0
+2022_15_ARI_DEN,2022,15,AFC West,DEN,ARI,3339,Away,ARI,Unnecessary Roughness,Discretionary (judgment),5,pass,3,8,0
+2022_15_KC_HOU,2022,15,AFC West,HOU,KC,3063,Home,HOU,Low Block,Other,8,pass,1,10,0
+2022_15_KC_HOU,2022,15,AFC West,HOU,KC,3212,Away,KC,Defensive Pass Interference,Discretionary (judgment),14,no_play,3,6,0
+2022_15_NE_LV,2022,15,AFC West,LV,NE,2921,Home,LV,Illegal Contact,Discretionary (judgment),6,run,3,7,0
+2022_15_NE_LV,2022,15,AFC West,LV,NE,3126,Home,LV,Delay of Game,Procedural (pre-snap),5,no_play,1,10,0
+2022_15_NE_LV,2022,15,AFC West,LV,NE,3343,Home,LV,Offensive Holding,Discretionary (judgment),10,punt,4,6,0
+2022_15_NE_LV,2022,15,AFC West,LV,NE,3379,Home,LV,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2022_15_NE_LV,2022,15,AFC West,LV,NE,3714,Away,NE,False Start,Procedural (pre-snap),5,no_play,2,7,0
+2022_15_TEN_LAC,2022,15,AFC West,LAC,TEN,3020,Away,TEN,Offensive Holding,Discretionary (judgment),10,no_play,2,7,0
+2022_15_TEN_LAC,2022,15,AFC West,LAC,TEN,3120,Away,TEN,Face Mask,Discretionary (judgment),15,run,1,10,0
+2022_15_TEN_LAC,2022,15,AFC West,LAC,TEN,3958,Home,LAC,Delay of Game,Procedural (pre-snap),5,no_play,2,10,0
+2022_16_DEN_LA,2022,16,AFC West,LA,DEN,2925,Away,DEN,Roughing the Passer,Discretionary (judgment),5,no_play,3,3,0
+2022_16_DEN_LA,2022,16,AFC West,LA,DEN,3291,Home,LA,Defensive Pass Interference,Discretionary (judgment),1,no_play,NA,0,0
+2022_16_DEN_LA,2022,16,AFC West,LA,DEN,3316,Home,LA,Defensive Holding,Discretionary (judgment),0,no_play,NA,0,0
+2022_16_LAC_IND,2022,16,AFC West,IND,LAC,2815,Away,LAC,False Start,Procedural (pre-snap),5,no_play,1,10,0
+2022_16_LV_PIT,2022,16,AFC West,PIT,LV,2600,Home,PIT,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_16_LV_PIT,2022,16,AFC West,PIT,LV,3548,Home,PIT,Unsportsmanlike Conduct,Discretionary (judgment),15,pass,2,10,0
+2022_16_SEA_KC,2022,16,AFC West,KC,SEA,2941,Home,KC,Offensive Holding,Discretionary (judgment),10,no_play,2,8,0
+2022_17_DEN_KC,2022,17,AFC West,KC,DEN,3265,Home,KC,Defensive Pass Interference,Discretionary (judgment),7,no_play,3,6,0
+2022_17_DEN_KC,2022,17,AFC West,KC,DEN,3387,Home,KC,Illegal Use of Hands,Discretionary (judgment),5,no_play,4,7,0
+2022_17_LA_LAC,2022,17,AFC West,LAC,LA,2925,Home,LAC,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_17_SF_LV,2022,17,AFC West,LV,SF,2846,Home,LV,Offensive Too Many Men on Field,Other,5,no_play,1,10,0
+2022_17_SF_LV,2022,17,AFC West,LV,SF,3222,Home,LV,False Start,Procedural (pre-snap),5,no_play,2,10,0
+2022_17_SF_LV,2022,17,AFC West,LV,SF,3503,Home,LV,Offensive Holding,Discretionary (judgment),10,no_play,1,10,0
+2022_17_SF_LV,2022,17,AFC West,LV,SF,3567,Away,SF,Defensive Pass Interference,Discretionary (judgment),18,no_play,1,10,0
+2022_18_KC_LV,2022,18,AFC West,LV,KC,3410,Away,KC,Face Mask,Discretionary (judgment),15,pass,3,10,0
+2022_18_KC_LV,2022,18,AFC West,LV,KC,3445,Home,LV,Intentional Grounding,Other,11,pass,1,10,0
+2022_18_LAC_DEN,2022,18,AFC West,DEN,LAC,3774,Away,LAC,False Start,Procedural (pre-snap),5,no_play,2,10,0

@@ -1,5 +1,5 @@
 ---
-title: "NFC North: Fourth-Quarter Penalties in Close Games, 2018-2022"
+title: "AFC West: Fourth-Quarter Penalties in Close Games, 2018-2022"
 subtitle: "Applied Statistics 1 group project - Gerry's divisional analysis"
 author: "Gerry"
 date: "`r format(Sys.Date(), '%B %d, %Y')`"
@@ -51,11 +51,13 @@ robust_tidy <- function(model) {
 
 ## 1. Question and scope
 
-I use 2018-2022 regular-season games involving at least one NFC North team
-(CHI, DET, GB, MIN) to ask whether the **home-away difference in fourth-quarter
-penalties** changed in the COVID-affected 2020 season relative to 2018-2019 and
-2021-2022. My angle is **close games**, defined below, because crowd effects on
-officiating (if any) should matter most when the game is still undecided.
+I use 2018-2022 regular-season games involving at least one AFC West team
+(KC, DEN, LAC, and the Raiders) to ask whether the **home-away difference in
+fourth-quarter penalties** changed in the COVID-affected 2020 season relative to
+2018-2019 and 2021-2022. nflverse codes the Raiders as `OAK` in 2018-2019 and
+`LV` from 2020; both codes are included. My angle is **close games**, defined
+below, because crowd effects on officiating (if any) should matter most when the
+game is still undecided.
 
 The unit of analysis is the **game**, not the play. Penalty counts are compared
 as per-game totals and as rates per 100 fourth-quarter plays; inference is on
@@ -65,7 +67,8 @@ a game (or plays within a drive) as independent observations.
 ## 2. Data loading and filtering
 
 ```{r config}
-nfc_north <- c("CHI", "DET", "GB", "MIN")
+# nflverse uses season-specific codes: OAK (2018-2019) and LV (2020-2022)
+afc_west <- c("KC", "DEN", "LAC", "OAK", "LV")
 seasons <- 2018:2022
 close_threshold <- 8   # |home - away| at the start of Q4
 ```
@@ -73,43 +76,43 @@ close_threshold <- 8   # |home - away| at the start of Q4
 ```{r schedules}
 schedule_all <- load_schedules(seasons)
 
-nfc_north_schedule <- schedule_all %>%
+afc_west_schedule <- schedule_all %>%
   filter(
     game_type == "REG",                 # regular season only
     location == "Home",                 # drops neutral-site games (London, Munich, ...)
-    home_team %in% nfc_north | away_team %in% nfc_north
+    home_team %in% afc_west | away_team %in% afc_west
   ) %>%
   select(game_id, season, week, gameday, home_team, away_team,
          home_score, away_score, result, location, roof, surface,
          overtime, div_game) %>%
-  mutate(division = "NFC North") %>%
+  mutate(division = "AFC West") %>%
   arrange(season, week, game_id)
 
 # Neutral-site games that meet the team filter but are excluded by location
 excluded_neutral <- schedule_all %>%
   filter(game_type == "REG", location != "Home",
-         home_team %in% nfc_north | away_team %in% nfc_north) %>%
+         home_team %in% afc_west | away_team %in% afc_west) %>%
   select(game_id, season, week, home_team, away_team, location,
          home_score, away_score) %>%
   arrange(season, week)
 
 tibble(
-  games = nrow(nfc_north_schedule),
-  unique_game_ids = n_distinct(nfc_north_schedule$game_id),
+  games = nrow(afc_west_schedule),
+  unique_game_ids = n_distinct(afc_west_schedule$game_id),
   neutral_site_games_excluded = nrow(excluded_neutral),
-  seasons = paste(range(nfc_north_schedule$season), collapse = "-")
+  seasons = paste(range(afc_west_schedule$season), collapse = "-")
 ) %>%
-  kable(caption = "NFC North regular-season games retained (2018-2022).")
+  kable(caption = "AFC West regular-season games retained (2018-2022).")
 ```
 
 ```{r pbp}
 # All plays for the retained games: needed to recover pre-play scores.
-nfc_north_pbp_all <- load_pbp(seasons) %>%
-  filter(game_id %in% nfc_north_schedule$game_id)
+afc_west_pbp_all <- load_pbp(seasons) %>%
+  filter(game_id %in% afc_west_schedule$game_id)
 
 # Analysis copy that follows the repository convention of dropping plays
 # without a play_type (timeouts, quarter-end markers, notes).
-nfc_north_pbp <- nfc_north_pbp_all %>%
+afc_west_pbp <- afc_west_pbp_all %>%
   filter(!is.na(play_type)) %>%
   select(game_id, season, week, play_id, posteam, posteam_type, home_team, away_team,
          qtr, game_seconds_remaining, total_home_score, total_away_score,
@@ -130,7 +133,7 @@ final score. Two independent derivations are computed and cross-checked:
    score at the end of Q3, i.e. at the start of Q4.
 
 ```{r q4-start}
-q4_start_preplay <- nfc_north_pbp_all %>%
+q4_start_preplay <- afc_west_pbp_all %>%
   filter(qtr == 4, posteam %in% c(home_team, away_team), !is.na(posteam_score)) %>%
   arrange(game_id, play_id) %>%
   group_by(game_id) %>%
@@ -142,7 +145,7 @@ q4_start_preplay <- nfc_north_pbp_all %>%
     q4_start_away_score = as.integer(if_else(posteam == away_team, posteam_score, defteam_score))
   )
 
-q4_start_postplay_check <- nfc_north_pbp_all %>%
+q4_start_postplay_check <- afc_west_pbp_all %>%
   filter(qtr < 4) %>%
   group_by(game_id) %>%
   summarise(
@@ -194,10 +197,10 @@ Declined and offsetting penalties still appear as flags with 0 or few yards; the
 are kept so that "penalty called" is measured consistently across seasons.
 
 ```{r penalties}
-q4_penalty_plays <- nfc_north_pbp %>%
+q4_penalty_plays <- afc_west_pbp %>%
   filter(qtr == 4, penalty == 1, penalty_team %in% c(home_team, away_team)) %>%
   mutate(
-    division = "NFC North",
+    division = "AFC West",
     covid_2020 = as.integer(season == 2020),
     penalized_side = case_when(
       penalty_team == home_team ~ "Home",
@@ -241,12 +244,12 @@ q4_penalty_summary <- q4_penalty_plays %>%
     .groups = "drop"
   )
 
-q4_play_counts <- nfc_north_pbp %>%
+q4_play_counts <- afc_west_pbp %>%
   filter(qtr == 4) %>%
   count(game_id, name = "q4_plays")
 
 # Q4 offensive EPA per play, by side (pass and run plays with a non-missing EPA)
-q4_epa_summary <- nfc_north_pbp %>%
+q4_epa_summary <- afc_west_pbp %>%
   filter(qtr == 4, play_type %in% c("pass", "run"), !is.na(epa)) %>%
   mutate(offense_side = if_else(posteam == home_team, "Home", "Away")) %>%
   group_by(game_id, offense_side) %>%
@@ -256,15 +259,15 @@ q4_epa_summary <- nfc_north_pbp %>%
 ```
 
 ```{r game-level}
-nfc_north_games <- nfc_north_schedule %>%
+afc_west_games <- afc_west_schedule %>%
   left_join(q4_start_preplay, by = "game_id") %>%
   left_join(q4_play_counts, by = "game_id") %>%
   left_join(q4_penalty_summary, by = "game_id") %>%
   left_join(q4_epa_summary, by = "game_id") %>%
   mutate(
     covid_2020 = as.integer(season == 2020),
-    division_team = if_else(home_team %in% nfc_north, home_team, away_team),
-    is_division_matchup = home_team %in% nfc_north & away_team %in% nfc_north,
+    division_team = if_else(home_team %in% afc_west, home_team, away_team),
+    is_division_matchup = home_team %in% afc_west & away_team %in% afc_west,
     q4_start_diff = q4_start_home_score - q4_start_away_score,
     final_diff = home_score - away_score,
     is_close_game = close_game_rule(q4_start_diff),
@@ -297,7 +300,7 @@ nfc_north_games <- nfc_north_schedule %>%
   ) %>%
   arrange(season, week, game_id)
 
-glimpse(nfc_north_games)
+glimpse(afc_west_games)
 ```
 
 Home minus away is the sign convention everywhere: a positive
@@ -311,8 +314,8 @@ penalty-record completeness, and the zero-penalty assumption used when filling
 game-level counts.
 
 ```{r quality-checks}
-q4_flags_all <- nfc_north_pbp_all %>% filter(qtr == 4, penalty == 1)
-q4_flags_kept <- nfc_north_pbp %>% filter(qtr == 4, penalty == 1)
+q4_flags_all <- afc_west_pbp_all %>% filter(qtr == 4, penalty == 1)
+q4_flags_kept <- afc_west_pbp %>% filter(qtr == 4, penalty == 1)
 
 flags_per_play <- q4_flags_kept %>%
   count(game_id, play_id) %>%
@@ -342,30 +345,30 @@ checks <- tibble(
     "Missing Q4 EPA per side (game level)"
   ),
   value = c(
-    nrow(nfc_north_games),
-    sum(duplicated(nfc_north_schedule$game_id)),
-    sum(is.na(nfc_north_games$home_score) | is.na(nfc_north_games$away_score)),
-    sum(nfc_north_games$result != nfc_north_games$home_score - nfc_north_games$away_score, na.rm = TRUE),
+    nrow(afc_west_games),
+    sum(duplicated(afc_west_schedule$game_id)),
+    sum(is.na(afc_west_games$home_score) | is.na(afc_west_games$away_score)),
+    sum(afc_west_games$result != afc_west_games$home_score - afc_west_games$away_score, na.rm = TRUE),
     nrow(excluded_neutral),
-    sum(!is.na(nfc_north_games$q4_start_diff)),
-    sum(is.na(nfc_north_games$q4_plays)),
-    sum(nfc_north_games$q4_start_home_score > nfc_north_games$home_score |
-          nfc_north_games$q4_start_away_score > nfc_north_games$away_score, na.rm = TRUE),
+    sum(!is.na(afc_west_games$q4_start_diff)),
+    sum(is.na(afc_west_games$q4_plays)),
+    sum(afc_west_games$q4_start_home_score > afc_west_games$home_score |
+          afc_west_games$q4_start_away_score > afc_west_games$away_score, na.rm = TRUE),
     sum(q4_score_check$home_mismatch | q4_score_check$away_mismatch, na.rm = TRUE),
     nrow(q4_flags_all),
     nrow(q4_flags_kept),
     sum(is.na(q4_flags_kept$penalty_team)),
     sum(is.na(q4_flags_kept$penalty_type)),
     max(flags_per_play),
-    2 * nrow(nfc_north_games) -
-      sum(nfc_north_games$q4_penalties_home > 0) -
-      sum(nfc_north_games$q4_penalties_away > 0),
-    sum(abs(nfc_north_games$q4_start_diff) == 8 & nfc_north_games$is_close_game),
-    sum(abs(nfc_north_games$q4_start_diff) == 9 & nfc_north_games$is_close_game),
-    sum(nfc_north_games$home_score == nfc_north_games$away_score, na.rm = TRUE),
-    sum(nfc_north_games$overtime == 1, na.rm = TRUE),
-    sum(is.na(nfc_north_games$q4_epa_per_play_home) |
-        is.na(nfc_north_games$q4_epa_per_play_away))
+    2 * nrow(afc_west_games) -
+      sum(afc_west_games$q4_penalties_home > 0) -
+      sum(afc_west_games$q4_penalties_away > 0),
+    sum(abs(afc_west_games$q4_start_diff) == 8 & afc_west_games$is_close_game),
+    sum(abs(afc_west_games$q4_start_diff) == 9 & afc_west_games$is_close_game),
+    sum(afc_west_games$home_score == afc_west_games$away_score, na.rm = TRUE),
+    sum(afc_west_games$overtime == 1, na.rm = TRUE),
+    sum(is.na(afc_west_games$q4_epa_per_play_home) |
+        is.na(afc_west_games$q4_epa_per_play_away))
   )
 )
 
@@ -383,23 +386,68 @@ interpretation:
 * A game with no Q4 penalty rows is a **true zero**, not missing data: the play
   data cover every game and every Q4 play, and `penalty_team`/`penalty_type` are
   never missing on a flagged play.
-* Ties (3), overtime games (17), and games with very lopsided Q4-start scores are
-  valid records and are kept. Games are not dropped for being blowouts; instead
-  `is_close_game` defines the analysis subset.
+* Ties (`r sum(afc_west_games$home_score == afc_west_games$away_score, na.rm = TRUE)`),
+  overtime games (`r sum(afc_west_games$overtime == 1, na.rm = TRUE)`), and games with
+  very lopsided Q4-start scores are valid records and are kept. Games are not
+  dropped for being blowouts; instead `is_close_game` defines the analysis subset.
 
 The boundary rows in the table above confirm the rule on real data: all
-`r sum(abs(nfc_north_games$q4_start_diff) == 8 & nfc_north_games$is_close_game)`
-of the `r sum(abs(nfc_north_games$q4_start_diff) == 8)` games with exactly an
+`r sum(abs(afc_west_games$q4_start_diff) == 8 & afc_west_games$is_close_game)`
+of the `r sum(abs(afc_west_games$q4_start_diff) == 8)` games with exactly an
 8-point Q4-start margin are close games, and none of the
-`r sum(abs(nfc_north_games$q4_start_diff) == 9)` games with a 9-point margin is
+`r sum(abs(afc_west_games$q4_start_diff) == 9)` games with a 9-point margin is
 flagged. In the penalty-level file, `down` and `ydstogo` are missing for a few
 flags (for example penalties on kickoffs or extra points); they are kept for
 context and are not used in any calculation.
 
+### Team coverage and Raiders team codes
+
+```{r team-coverage}
+team_appearances <- bind_rows(
+  afc_west_games %>% transmute(season, team = home_team),
+  afc_west_games %>% transmute(season, team = away_team)
+) %>%
+  filter(team %in% afc_west) %>%
+  count(season, team) %>%
+  pivot_wider(names_from = team, values_from = n, values_fill = 0) %>%
+  arrange(season)
+
+team_appearances %>%
+  select(season, any_of(c("DEN", "KC", "LAC", "OAK", "LV"))) %>%
+  kable(caption = paste0("AFC West team appearances by season; the Raiders ",
+                         "appear as OAK (2018-2019) and LV (2020-2022)."))
+
+afc_west_games %>%
+  count(season, is_division_matchup) %>%
+  pivot_wider(names_from = is_division_matchup, values_from = n,
+              names_prefix = "division_matchup_", values_fill = 0) %>%
+  kable(caption = paste0("Games per season by whether both teams are in the ",
+                         "AFC West (each game counted once)."))
+
+franchise_teams <- unique(if_else(c(afc_west_games$home_team,
+                                    afc_west_games$away_team) == "OAK",
+                                  "LV",
+                                  c(afc_west_games$home_team,
+                                    afc_west_games$away_team)))
+
+stopifnot(
+  !anyDuplicated(afc_west_games$game_id),
+  all(c("KC", "DEN", "LAC", "LV") %in% franchise_teams),
+  all(c("OAK", "LV") %in% c(afc_west_games$home_team, afc_west_games$away_team)),
+  !any(afc_west_games$season >= 2020 &
+         (afc_west_games$home_team == "OAK" | afc_west_games$away_team == "OAK")),
+  !any(afc_west_games$season <= 2019 &
+         (afc_west_games$home_team == "LV" | afc_west_games$away_team == "LV"))
+)
+```
+
+The assertions confirm that every game appears once, all four franchises are
+present, `OAK` occurs only in 2018-2019, and `LV` occurs only from 2020 onward.
+
 ## 6. Descriptive statistics
 
 ```{r descriptives}
-season_summary <- nfc_north_games %>%
+season_summary <- afc_west_games %>%
   group_by(season) %>%
   summarise(
     games = n(),
@@ -420,11 +468,11 @@ season_summary %>%
         col.names = c("Season", "Games", "Close games", "Q4 plays/game",
                       "Home pen/game", "Away pen/game", "Home - away",
                       "SD of diff", "Home share", "Home per 100", "Away per 100"),
-        caption = "All NFC North games: Q4 penalty counts and rates by season.")
+        caption = "All AFC West games: Q4 penalty counts and rates by season.")
 ```
 
 ```{r descriptives-close}
-close_season_summary <- nfc_north_games %>%
+close_season_summary <- afc_west_games %>%
   filter(is_close_game) %>%
   group_by(season) %>%
   summarise(
@@ -449,7 +497,7 @@ close_season_summary %>%
 ```
 
 ```{r period-summary}
-period_summary <- nfc_north_games %>%
+period_summary <- afc_west_games %>%
   filter(is_close_game) %>%
   mutate(period = if_else(covid_2020 == 1, "2020 (COVID-19)", "2018-19, 2021-22")) %>%
   group_by(period) %>%
@@ -473,7 +521,7 @@ period_summary %>%
 
 ```{r penalty-types}
 q4_penalty_plays %>%
-  inner_join(select(nfc_north_games, game_id, is_close_game), by = "game_id") %>%
+  inner_join(select(afc_west_games, game_id, is_close_game), by = "game_id") %>%
   filter(is_close_game) %>%
   count(penalty_type, penalized_side) %>%
   pivot_wider(names_from = penalized_side, values_from = n, values_fill = 0) %>%
@@ -483,7 +531,7 @@ q4_penalty_plays %>%
   kable(caption = "Most common Q4 penalty types in close games, by penalized side (2018-2022).")
 
 q4_penalty_plays %>%
-  inner_join(select(nfc_north_games, game_id, is_close_game), by = "game_id") %>%
+  inner_join(select(afc_west_games, game_id, is_close_game), by = "game_id") %>%
   filter(is_close_game) %>%
   count(penalty_category, penalized_side) %>%
   pivot_wider(names_from = penalized_side, values_from = n, values_fill = 0) %>%
@@ -497,10 +545,10 @@ side_colors <- c(Home = "#1f77b4", Away = "#d62728")
 theme_set(theme_minimal(base_size = 11))
 
 # 1. Distribution of the Q4-start margin and where the close-game cut-off falls
-margin_counts <- nfc_north_games %>%
+margin_counts <- afc_west_games %>%
   count(q4_start_diff) %>%
-  complete(q4_start_diff = seq(min(nfc_north_games$q4_start_diff),
-                               max(nfc_north_games$q4_start_diff)),
+  complete(q4_start_diff = seq(min(afc_west_games$q4_start_diff),
+                               max(afc_west_games$q4_start_diff)),
            fill = list(n = 0)) %>%
   mutate(close_game = abs(q4_start_diff) <= close_threshold)
 
@@ -519,7 +567,7 @@ ggplot(margin_counts, aes(q4_start_diff, n, fill = close_game)) +
   theme(legend.position = "bottom")
 
 # 2. Q4 penalty rate per 100 Q4 plays, by season and penalized side
-rate_plot_data <- nfc_north_games %>%
+rate_plot_data <- afc_west_games %>%
   mutate(subset = if_else(is_close_game, "Close games", "All games")) %>%
   group_by(season, subset) %>%
   summarise(home = 100 * sum(q4_penalties_home) / sum(q4_plays),
@@ -539,7 +587,7 @@ ggplot(rate_plot_data, aes(factor(season), per_100_plays, color = side, group = 
   theme(legend.position = "bottom")
 
 # 3. Game-level home-minus-away differential with 95% confidence intervals
-diff_plot_data <- nfc_north_games %>%
+diff_plot_data <- afc_west_games %>%
   mutate(subset = if_else(is_close_game, "Close games", "All games")) %>%
   group_by(season, subset) %>%
   summarise(n = n(),
@@ -563,7 +611,7 @@ ggplot(diff_plot_data, aes(factor(season), mean_diff, color = subset, group = su
 
 # 4. Most common Q4 penalty types in close games, by penalized side
 type_counts <- q4_penalty_plays %>%
-  inner_join(select(nfc_north_games, game_id, is_close_game), by = "game_id") %>%
+  inner_join(select(afc_west_games, game_id, is_close_game), by = "game_id") %>%
   filter(is_close_game) %>%
   count(penalty_type, penalized_side)
 
@@ -592,19 +640,23 @@ The estimand is the change in the **home-minus-away Q4 penalty differential** in
 coefficient means the home team was penalized relatively more in 2020.
 
 ```{r models}
-close_games <- nfc_north_games %>% filter(is_close_game)
+close_games <- afc_west_games %>% filter(is_close_game)
 
 models <- list(
   "All games, unadjusted" =
-    lm(q4_penalty_diff ~ covid_2020, data = nfc_north_games),
+    lm(q4_penalty_diff ~ covid_2020, data = afc_west_games),
   "All games, + close-game indicator + Q4 plays" =
-    lm(q4_penalty_diff ~ covid_2020 + is_close_game + q4_plays, data = nfc_north_games),
+    lm(q4_penalty_diff ~ covid_2020 + is_close_game + q4_plays, data = afc_west_games),
   "Close games only, + Q4 plays (primary)" =
     lm(q4_penalty_diff ~ covid_2020 + q4_plays, data = close_games),
   "All games, 2020 x close-game interaction" =
-    lm(q4_penalty_diff ~ covid_2020 * is_close_game + q4_plays, data = nfc_north_games),
+    lm(q4_penalty_diff ~ covid_2020 * is_close_game + q4_plays, data = afc_west_games),
+  # OAK and LV are the same franchise; map OAK to LV so this robustness model
+  # has one fixed effect per franchise. The output field keeps nflverse codes.
   "Close games, + division-team fixed effects" =
-    lm(q4_penalty_diff ~ covid_2020 + q4_plays + division_team, data = close_games)
+    lm(q4_penalty_diff ~ covid_2020 + q4_plays + division_team,
+       data = close_games %>%
+         mutate(division_team = if_else(division_team == "OAK", "LV", division_team)))
 )
 
 model_table <- imap_dfr(models, function(model, label) {
@@ -768,7 +820,7 @@ p = `r round(paired_period_table$p.value[paired_period_table$period != "2020 (CO
 ```{r share-model}
 share_models <- list(
   "All games" = glm(cbind(q4_penalties_home, q4_penalties_away) ~ covid_2020,
-                    data = nfc_north_games, family = quasibinomial),
+                    data = afc_west_games, family = quasibinomial),
   "Close games" = glm(cbind(q4_penalties_home, q4_penalties_away) ~ covid_2020,
                       data = close_games, family = quasibinomial)
 )
@@ -797,8 +849,8 @@ penalized side in 2020.
 category_models <- list(
   "Procedural, close games" = lm(q4_procedural_diff ~ covid_2020 + q4_plays, data = close_games),
   "Judgment, close games" = lm(q4_discretionary_diff ~ covid_2020 + q4_plays, data = close_games),
-  "Procedural, all games" = lm(q4_procedural_diff ~ covid_2020 + q4_plays, data = nfc_north_games),
-  "Judgment, all games" = lm(q4_discretionary_diff ~ covid_2020 + q4_plays, data = nfc_north_games)
+  "Procedural, all games" = lm(q4_procedural_diff ~ covid_2020 + q4_plays, data = afc_west_games),
+  "Judgment, all games" = lm(q4_discretionary_diff ~ covid_2020 + q4_plays, data = afc_west_games)
 )
 
 imap_dfr(category_models, function(model, label) {
@@ -828,7 +880,7 @@ place to look. EPA is available for every pass and run play, so the game-level
 paired difference is well defined.
 
 ```{r epa}
-epa_games <- nfc_north_games %>%
+epa_games <- afc_west_games %>%
   filter(!is.na(q4_epa_per_play_home), !is.na(q4_epa_per_play_away))
 
 epa_season_table <- epa_games %>%
@@ -887,21 +939,26 @@ evidence for or against a crowd effect.
 
 ## 10. Summary of results
 
-* The NFC North sample contains `r nrow(nfc_north_games)` regular-season games,
+* The AFC West sample contains `r nrow(afc_west_games)` regular-season games,
   `r nrow(close_games)` of them close at the start of Q4 and
   `r sum(close_games$covid_2020)` of those close games in 2020.
 * The game-level home-minus-away Q4 penalty differential is close to zero in most
-  seasons. Its 2020 value is slightly negative (home teams were penalized slightly
-  less often than away teams), but the confidence interval includes zero in every
-  model, and the adjusted difference-in-differences estimate is also compatible
-  with no change.
-* The home share of Q4 penalties in close games was lower in 2020, but the
-  quasi-binomial odds ratio is not statistically distinguishable from 1.
+  seasons. In close games it averages
+  `r round(mean(close_games$q4_penalty_diff[close_games$covid_2020 == 1]), 2)`
+  penalties per game in 2020 versus
+  `r round(mean(close_games$q4_penalty_diff[close_games$covid_2020 == 0]), 2)`
+  in the other seasons (positive values mean the home team was penalized more).
+  The confidence interval for the 2020 change includes zero in every model, and
+  the adjusted difference-in-differences estimate is also compatible with no
+  change.
+* The home share of Q4 penalties in close games is not statistically
+  distinguishable between 2020 and the other seasons: the quasi-binomial odds
+  ratio confidence interval includes 1.
 * Neither the pre-snap (crowd-noise proxy) nor the judgment penalty category shows
   a clear 2020 shift; the same is true for individual penalty types descriptively.
 * Q4 offensive EPA differences are small and imprecise.
 
-Taken together, this NFC North analysis finds **no statistically detectable
+Taken together, this AFC West analysis finds **no statistically detectable
 change** in fourth-quarter home-away penalty patterns during 2020, in close games
 or overall. That is a statement about the precision of this sample, not proof that
 crowds do not matter, and the design cannot separate crowd absence from the other
@@ -914,8 +971,8 @@ ways the 2020 season differed.
   travel, and reduced attendance that varied by team and state. The `covid_2020`
   coefficient is a descriptive season contrast, not an estimate of a crowd effect,
   and these results cannot establish referee bias in either direction.
-* **Sample size and precision.** The NFC North sample has
-  `r nrow(nfc_north_games)` games, `r nrow(close_games)` of them close, and only
+* **Sample size and precision.** The AFC West sample has
+  `r nrow(afc_west_games)` games, `r nrow(close_games)` of them close, and only
   `r sum(close_games$covid_2020)` close games in 2020. Confidence intervals are
   therefore wide; a null result means "no detectable change with this sample",
   not "no change".
@@ -927,6 +984,10 @@ ways the 2020 season differed.
   one penalty type; offsetting or multiple fouls on a play, and some declined
   penalties, may be represented incompletely. Penalty yards are kept as a
   secondary measure but the analysis focuses on counts.
+* **Raiders team codes.** nflverse uses `OAK` for 2018-2019 and `LV` from 2020, so
+  `division_team` stores both codes. The fixed-effects robustness model maps `OAK`
+  to `LV` because it is the same franchise; the exported data keep the source
+  codes for merge fidelity.
 * **Q4-start scores are derived, not supplied.** The primary derivation uses the
   pre-play score of the first Q4 play with known possession. It was validated
   against end-of-Q3 cumulative scores for all games (0 mismatches), and no Q4-start
@@ -954,14 +1015,14 @@ ways the 2020 season differed.
 ```{r write-outputs}
 dir.create("data", showWarnings = FALSE)
 
-write_csv(nfc_north_games, "data/gerry_nfc_north_game_level.csv")
-write_csv(q4_penalty_plays, "data/gerry_nfc_north_q4_penalties.csv")
+write_csv(afc_west_games, "data/gerry_afc_west_game_level.csv")
+write_csv(q4_penalty_plays, "data/gerry_afc_west_q4_penalties.csv")
 
 tibble(
-  file = c("data/gerry_nfc_north_game_level.csv",
-           "data/gerry_nfc_north_q4_penalties.csv"),
-  rows = c(nrow(nfc_north_games), nrow(q4_penalty_plays)),
-  columns = c(ncol(nfc_north_games), ncol(q4_penalty_plays)),
+  file = c("data/gerry_afc_west_game_level.csv",
+           "data/gerry_afc_west_q4_penalties.csv"),
+  rows = c(nrow(afc_west_games), nrow(q4_penalty_plays)),
+  columns = c(ncol(afc_west_games), ncol(q4_penalty_plays)),
   grain = c("one row per game", "one row per Q4 penalty flag")
 ) %>%
   kable(caption = "Files written for the later divisional merge.")
@@ -973,7 +1034,7 @@ survive:
 
 ```{r roundtrip-check}
 roundtrip <- read_csv(
-  "data/gerry_nfc_north_game_level.csv",
+  "data/gerry_afc_west_game_level.csv",
   show_col_types = FALSE,
   col_types = cols(
     .default = col_guess(),
@@ -988,8 +1049,8 @@ roundtrip <- read_csv(
 )
 
 stopifnot(
-  identical(names(roundtrip), names(nfc_north_games)),
-  nrow(roundtrip) == nrow(nfc_north_games),
+  identical(names(roundtrip), names(afc_west_games)),
+  nrow(roundtrip) == nrow(afc_west_games),
   !anyDuplicated(roundtrip$game_id),
   is.character(roundtrip$game_id),
   is.integer(roundtrip$season),
@@ -1021,7 +1082,7 @@ schema_required <- tribble(
   "game_id", "character", "nflverse game identifier; unique key for the merge",
   "season", "integer", "2018-2022 season",
   "week", "integer", "Regular-season week",
-  "division", "character", "Member division label, e.g. 'NFC North'",
+  "division", "character", "Member division label, e.g. 'AFC West'",
   "home_team", "character", "Home team abbreviation",
   "away_team", "character", "Away team abbreviation",
   "home_score", "integer", "Final home score (schedule)",
@@ -1038,13 +1099,13 @@ schema_required <- tribble(
   "covid_2020", "integer", "1 for the 2020 season, 0 otherwise"
 )
 
-extra_fields <- setdiff(names(nfc_north_games), schema_required$field)
+extra_fields <- setdiff(names(afc_west_games), schema_required$field)
 
 bind_rows(
-  schema_required %>% mutate(present_in_this_file = field %in% names(nfc_north_games)),
+  schema_required %>% mutate(present_in_this_file = field %in% names(afc_west_games)),
   tibble(
     field = extra_fields,
-    type = map_chr(nfc_north_games[extra_fields], ~ class(.x)[1]),
+    type = map_chr(afc_west_games[extra_fields], ~ class(.x)[1]),
     description = "Additional derived field (optional in the combined file)",
     present_in_this_file = TRUE
   )
@@ -1054,34 +1115,34 @@ bind_rows(
 
 ```{r schema-assertions}
 stopifnot(
-  is.character(nfc_north_games$game_id),
-  !anyNA(nfc_north_games$game_id),
-  !anyDuplicated(nfc_north_games$game_id),
-  is.integer(nfc_north_games$season),
-  is.integer(nfc_north_games$week),
-  is.character(nfc_north_games$division),
-  is.character(nfc_north_games$home_team),
-  is.character(nfc_north_games$away_team),
-  is.integer(nfc_north_games$home_score),
-  is.integer(nfc_north_games$away_score),
-  is.integer(nfc_north_games$final_diff),
-  is.integer(nfc_north_games$q4_start_home_score),
-  is.integer(nfc_north_games$q4_start_away_score),
-  is.integer(nfc_north_games$q4_start_diff),
-  is.logical(nfc_north_games$is_close_game),
-  is.integer(nfc_north_games$q4_plays),
-  is.integer(nfc_north_games$q4_penalties_home),
-  is.integer(nfc_north_games$q4_penalties_away),
-  is.integer(nfc_north_games$q4_penalty_diff),
-  is.integer(nfc_north_games$covid_2020)
+  is.character(afc_west_games$game_id),
+  !anyNA(afc_west_games$game_id),
+  !anyDuplicated(afc_west_games$game_id),
+  is.integer(afc_west_games$season),
+  is.integer(afc_west_games$week),
+  is.character(afc_west_games$division),
+  is.character(afc_west_games$home_team),
+  is.character(afc_west_games$away_team),
+  is.integer(afc_west_games$home_score),
+  is.integer(afc_west_games$away_score),
+  is.integer(afc_west_games$final_diff),
+  is.integer(afc_west_games$q4_start_home_score),
+  is.integer(afc_west_games$q4_start_away_score),
+  is.integer(afc_west_games$q4_start_diff),
+  is.logical(afc_west_games$is_close_game),
+  is.integer(afc_west_games$q4_plays),
+  is.integer(afc_west_games$q4_penalties_home),
+  is.integer(afc_west_games$q4_penalties_away),
+  is.integer(afc_west_games$q4_penalty_diff),
+  is.integer(afc_west_games$covid_2020)
 )
 ```
 
 ### Deduplicating overlapping interdivision games
 
 Filtering on "at least one team from my division" means a game between two
-members' divisions (for example GB vs. BAL, or CHI vs. CLE) appears in both
-members' files. Games inside one division (for example CHI vs. GB) appear only in
+members' divisions (for example KC vs. BAL, or LAC vs. CLE) appears in both
+members' files. Games inside one division (for example KC vs. LAC) appear only in
 that division's file. The planned combination rule is therefore:
 
 1. Stack the four members' game-level files (`bind_rows`).
@@ -1090,7 +1151,7 @@ that division's file. The planned combination rule is therefore:
    properties of the game, so any disagreement indicates a coding bug to fix, not
    something to overwrite silently.
 3. Keep **one row per `game_id`**, and record which divisions contributed the game
-   in `division` (`"AFC North; NFC North"`) plus `n_divisions`.
+   in `division` (`"AFC North; AFC West"`) plus `n_divisions`.
 4. Drop the member-specific `division_team` field; team identity remains available
    through `home_team`/`away_team`, and team-to-division maps can be joined if
    needed.
@@ -1146,7 +1207,7 @@ combine_division_files <- function(paths) {
 
 # Placeholder file names: replace with the other members' actual output files.
 combined <- combine_division_files(c(
-  "data/gerry_nfc_north_game_level.csv",
+  "data/gerry_afc_west_game_level.csv",
   "data/reuel_afc_north_game_level.csv",
   "data/member3_division_game_level.csv",
   "data/member4_division_game_level.csv"
