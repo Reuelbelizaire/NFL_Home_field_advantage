@@ -1,0 +1,213 @@
+
+---
+title: "AFC West Home-Field Advantage Analysis"
+author: "Cyncier Harrison"
+date: "2026-11-14"
+output: html_document
+---
+
+```{r setup, message=FALSE, warning=FALSE}
+library(nflreadr)
+library(tidyverse)
+library(knitr)
+```
+
+```{r load-data}
+# Define AFC West teams
+my_division <- c("KC", "DEN", "LV", "OAK", "LAC")
+
+# Load regular-season games from 2018-2022
+afc_west_schedule <- load_schedules(2018:2022) %>%
+  filter(
+    location == "Home",
+    game_type == "REG",
+    home_team %in% my_division |
+      away_team %in% my_division
+  ) %>%
+  select(game_id, season, home_team, away_team,
+         home_score, away_score, result)
+
+# Preview and check the dataset
+head(afc_west_schedule)
+dim(afc_west_schedule)
+```
+
+
+```{r home-win-percentage}
+home_win_stats <- afc_west_schedule %>%
+  filter(home_team %in% my_division) %>%
+  mutate(
+    home_team = if_else(home_team == "OAK", "LV", home_team),
+    home_win = if_else(home_score > away_score, 1, 0)
+  ) %>%
+  group_by(season, home_team) %>%
+  summarise(
+    home_games = n(),
+    home_wins = sum(home_win),
+    home_win_pct = round(mean(home_win) * 100, 2),
+    avg_home_margin = round(mean(home_score - away_score), 2),
+    .groups = "drop"
+  )
+
+kable(home_win_stats)
+```
+
+
+```{r away-win-percentage}
+away_win_stats <- afc_west_schedule %>%
+  filter(away_team %in% my_division) %>%
+  mutate(
+    away_team = if_else(away_team == "OAK", "LV", away_team),
+    away_win = if_else(away_score > home_score, 1, 0)
+  ) %>%
+  group_by(season, away_team) %>%
+  summarise(
+    away_games = n(),
+    away_wins = sum(away_win),
+    away_win_pct = round(mean(away_win) * 100, 2),
+    avg_away_margin = round(mean(away_score - home_score), 2),
+    .groups = "drop"
+  )
+
+kable(away_win_stats)
+```
+
+
+```{r home-field-advantage}
+hfa_stats <- home_win_stats %>%
+  left_join(
+    away_win_stats,
+    by = c("season", "home_team" = "away_team")
+  ) %>%
+  rename(team = home_team) %>%
+  mutate(
+    home_field_advantage = round(
+      home_win_pct - away_win_pct, 2
+    ),
+    margin_advantage = round(
+      avg_home_margin - avg_away_margin, 2
+    )
+  ) %>%
+  select(
+    season, team, home_win_pct, away_win_pct,
+    home_field_advantage, margin_advantage
+  )
+
+kable(hfa_stats)
+```
+
+
+```{r division-home-field-advantage}
+division_hfa <- hfa_stats %>%
+  group_by(season) %>%
+  summarise(
+    avg_home_win_pct = round(mean(home_win_pct), 2),
+    avg_away_win_pct = round(mean(away_win_pct), 2),
+    avg_hfa = round(mean(home_field_advantage), 2),
+    avg_margin_advantage = round(mean(margin_advantage), 2),
+    .groups = "drop"
+  )
+
+kable(division_hfa)
+```
+
+
+```{r hfa-graph}
+ggplot(division_hfa, aes(
+  x = factor(season),
+  y = avg_hfa,
+  fill = season == 2020
+)) +
+  geom_col(width = 0.65) +
+  geom_hline(yintercept = 0, color = "black") +
+  geom_text(
+    aes(label = paste0(avg_hfa, " pp")),
+    vjust = ifelse(division_hfa$avg_hfa >= 0, -0.5, 1.5)
+  ) +
+  scale_fill_manual(
+    values = c("FALSE" = "#102A43",
+               "TRUE" = "#D4A853"),
+    guide = "none"
+  ) +
+  scale_y_continuous(limits = c(-25, 30)) +
+  labs(
+    title = "AFC West Home-Field Advantage",
+    subtitle = "2018-2022 NFL Seasons",
+    x = "Season",
+    y = "Home Win % - Away Win %"
+  ) +
+  theme_minimal(base_size = 14)
+```
+
+
+```{r hypothesis-testing}
+hfa_test_data <- hfa_stats %>%
+  mutate(
+    period = if_else(season == 2020, "COVID", "Other")
+  ) %>%
+  group_by(team, period) %>%
+  summarise(
+    avg_hfa = mean(home_field_advantage),
+    .groups = "drop"
+  ) %>%
+  pivot_wider(
+    names_from = period,
+    values_from = avg_hfa
+  )
+
+kable(hfa_test_data)
+
+t.test(
+  hfa_test_data$COVID,
+  hfa_test_data$Other,
+  paired = TRUE,
+  conf.level = 0.95
+)
+```
+## Conclusion
+
+The AFC West experienced a noticeable decline in home-field advantage during the 2020 COVID-19 season. The division's average home-field advantage was -18.75 percentage points in 2020, making it the only season with a negative average home-field advantage between 2018 and 2022.
+
+Three of the four AFC West teams performed better on the road than at home during 2020.
+
+However, a paired t-test produced a p-value of 0.2058, indicating that the observed difference was not statistically significant at the 0.05 significance level.
+
+Although the results suggest a possible relationship between crowd restrictions and home-field advantage, the small sample size and lack of direct attendance measurements prevent us from establishing a causal relationship. 
+
+
+```{r team-hfa-graph}
+ggplot(hfa_stats, aes(
+  x = season,
+  y = home_field_advantage,
+  color = team,
+  group = team
+)) +
+  geom_line(linewidth = 1.2) +
+  geom_point(size = 3.5) +
+  geom_hline(
+    yintercept = 0,
+    linetype = "dashed"
+  ) +
+  geom_vline(
+    xintercept = 2020,
+    linetype = "dashed",
+    color = "gray50"
+  ) +
+  scale_color_manual(
+    values = c(
+      "KC" = "#E31837",
+      "DEN" = "#FB4F14",
+      "LV" = "#000000",
+      "LAC" = "#0080C6"
+    )
+  ) +
+  scale_x_continuous(breaks = 2018:2022) +
+  labs(
+    title = "Home-Field Advantage by AFC West Team",
+    subtitle = "Before, During, and After the 2020 COVID Season",
+    x = "Season",
+    y = "Home-Field Advantage (Percentage Points)",
+    color = "Team"
+  ) +
+  theme_minimal(base_size = 14)
+```
